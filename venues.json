@@ -169,7 +169,7 @@
     "qty": 5,
     "jpy": 1140,
     "hkd": 58,
-    "note": "¥1,530 adult x2, ¥880 child x3 - the official base day-use rate. Discount plans are ¥800/¥500."
+    "note": "official base day-use rate. Discount plans ¥800/¥500. If the hotel is shut for maintenance the same-village alternatives cost ¥300-¥1,200 a head, so the fallback is cheaper, not more expensive"
    },
    {
     "cat": "Onsen",
@@ -458,6 +458,31 @@
      "text": "Check for tattoos before the airport onsen",
      "done": false,
      "detail": "The New Chitose Airport Onsen refuses entry outright to anyone with a tattoo or a sticker that resembles one, and children in diapers cannot use the large baths. The baths are also split by gender from age 7, so the 7 year old goes with a parent."
+    }
+   ]
+  },
+  {
+   "group": "Biei day, before you drive",
+   "items": [
+    {
+     "id": "c-parkhills",
+     "text": "Call Hotel Park Hills on 0166-94-3041 to confirm it is open on 31 March",
+     "done": false,
+     "critical": true,
+     "detail": "The hotel shuts for maintenance every spring - published windows have been 3-12 April 2022, 3-13 April 2023, 1-24 April 2024, 6-17 April 2025 and 7-17 April 2026. You arrive on 31 March, so it is probably open, but the 2027 dates are not published yet. The phone line only answers 9:00 to 15:00, so call during the day, before you set off from Furano."
+    },
+    {
+     "id": "c-bluepond-light",
+     "text": "Blue Pond March lighting hours - 18:00 to 21:00",
+     "done": false,
+     "critical": true,
+     "detail": "The illumination runs from late October to around 22 April. In March the lights come on at 18:00 and go off at 21:00. The parking lot closes at 19:00 and the free shuttle from Shirogane Onsen village runs from 1 November. Set the pond for 18:00 and do not plan to linger past 19:30."
+    },
+    {
+     "id": "c-bluepond-snow",
+     "text": "Set expectations on the Blue Pond - it is not blue in March",
+     "done": false,
+     "detail": "In winter the pond surface is covered in snow, so you see the lighting show on snow and the larch tree shadows rather than the famous blue water. It is still spectacular and worth the drive, but do not let the kids expect a blue lake. Stay on the viewing bridge and do not step onto the ice."
     }
    ]
   }
@@ -1381,14 +1406,47 @@
      "tabelog": null,
      "tier": "¥",
      "duration": "3h",
-     "why": "Day use from 11:00 to 21:00, with a snowy mountain gorge rotenburo above the valley floor.",
-     "tip": "Kids: the outdoor bath in the gorge is the best of the three onsens - go at dusk when the snow is falling. If the hotel is closed for maintenance, Biei has smaller day-use onsens in the village - ask the car hire desk.",
+     "why": "Day use from 11:00 to 21:00, with a snowy mountain gorge rotenburo above the valley floor. It is the biggest and most photogenic of the Shirogane complex, and it has the one thing the others do not - a proper rest room to sit in.",
+     "tip": "Kids: the outdoor bath in the gorge is the best of the three onsens - go at dusk when the snow is falling. If the hotel is shut, do not drive anywhere else: four day-use onsens sit within a few minutes' walk in the same Shirogane Onsen village, on the same water, with the same bus stop.",
      "hours": "Day use 11:00-21:00 - adult ¥1,530 / child ¥880 (discount plans ¥800 / ¥500). Meal + bath package ¥1,970 / ¥1,540",
      "flags": [
-      "CLOSURE RISK - the hotel has closed for maintenance in late March / early April EVERY YEAR since 2023 (2026: 5 Apr, 2025: 11 Mar, 2024: 20 Mar, 2023: 31 Mar). The 2027 date is not published and could fall inside 27 Mar - 4 Apr. CHECK THIS FIRST",
+      "CLOSURE RISK - the hotel shuts for maintenance every spring. Published windows: 2022 Apr 3-12, 2023 Apr 3-13, 2024 Apr 1-24, 2025 Apr 6-17, 2026 Apr 7-17 - all EARLY APRIL. You are here Mar 31, so it is probably open, but the 2027 dates are not published. Call 0166-94-3041 (9:00-15:00) before you drive up",
+      "If it is shut, walk 5 minutes to the same village - four alternatives below, same spring water, same bus stop",
       "Free tatami rest room 11:00-17:00",
       "Towels: face ¥220, bath towel loan ¥330",
-      "Optional free shuttle covers a 120 km radius"
+      "Optional free shuttle covers a 120 km radius",
+      "Room refurbishment runs mid-Nov to late April but bathing and dining stay open - only a full closure stops you"
+     ]
+    },
+    {
+     "id": "d4-onsen-alt",
+     "time": "14:00",
+     "name": "Backup onsens if Shirogane Park Hills is shut",
+     "jp": "美瑛 白金温泉 日帰り",
+     "photos": [
+      "Shirogane Onsen",
+      "onsen open air bath snow",
+      "onsen rotenburo snow"
+     ],
+     "maps": "Shirogane Onsen Biei",
+     "cats": [
+      "onsen"
+     ],
+     "drive": "Same village",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥¥",
+     "duration": "Same day, walkable",
+     "why": "All four are in the same Shirogane Onsen village, on the same spring water drilled in 1950, with the same bus stop - so if Park Hills is closed for maintenance you walk over instead of driving anywhere. Ranked for your afternoon: Aonobi Yuyu (11:00-20:00, ¥1,200 adult / ¥600 child, open-air bath AND sauna, 100% free-flow and the highest metasilicic acid of the lot) is the closest match to what you lose. Mori no Shizuku RIN (11:00-21:00, ¥1,200 / ¥600, open-air plus sauna) runs half an hour later and has a free shuttle bus from Biei and Asahikawa stations if you book it. Then the National Health Center (9:30-20:00, ¥300 adult / ¥100 child, open-air only, no sauna, closed Mondays) - a third of the price, and Shirogane Onsen Guesthouse (11:00-18:00, ¥600 / ¥300, open-air, no sauna).",
+     "tip": "Kids: the National Health Center at ¥300 is the one to pick if the budget is tight and you do not need a sauna - the open-air bath is the same water. Wife: Aonobi Yuyu has the best bath of the fallback group, and it is the closest to the Blue Pond, so you are not walking back through the village in the dark. Note Mori no Ryotei Biei is 11:00-14:00 only and closed Mondays, so it is no use to you on a Wednesday afternoon.",
+     "hours": "Aonobi Yuyu 11:00-20:00 (last entry 19:30) / RIN 11:00-21:00 (last entry 20:30) / National Health Center 9:30-20:00 / Guesthouse 11:00-18:00",
+     "flags": [
+      "Aonobi Yuyu ¥1,200 adult / ¥600 child, towel set ¥330",
+      "Mori no Shizuku RIN ¥1,200 / ¥600, bath towel loan ¥100 - open latest",
+      "National Health Center ¥300 / ¥100 - cheapest by far, open-air only, closed Mondays",
+      "Guesthouse ¥600 / ¥300 - open-air only, no sauna",
+      "All four: same spring water, same village, same bus stop",
+      "Mori no Ryotei Biei 11:00-14:00 only, closed Mondays - no use on a Wednesday"
      ]
     },
     {
@@ -1411,11 +1469,15 @@
      "tabelog": null,
      "tier": "¥",
      "duration": "1h",
-     "why": "Frozen blue water, lit at night, against black mountains. It is the single most beautiful image of this trip.",
-     "tip": "Kids: give them 15 minutes at the pond and keep the rest for the onsen. Cold hands, warm bath after.",
-     "hours": "Daytime 09:00-17:00 / illumination ~17:00-21:00 (winter season)",
+     "why": "Frozen blue water, lit at night against black mountains. It is the single most beautiful image of the trip - with one honest caveat: in winter the pond surface is under snow, so you see the light show on snow and the larch shadows, not the famous blue water. The blue is a summer thing.",
+     "tip": "Kids: the path from the car park to the viewing bridge is genuinely dark and icy, so bring a phone torch and take their hands. Wife: in March the lights come on at 18:00, so be at the pond by 18:00 rather than 18:30 - the parking lot closes at 19:00 and the last shuttle back is earlier. A free shuttle runs from Shirogane Onsen village from 1 November, so if you end up at one of the backup onsens you can skip the car entirely.",
+     "hours": "Illumination 18:00-21:00 in March (17:00 Oct-Nov, 16:30 Dec, 17:30 Feb, 18:30 Apr) - runs 24 Oct to about 22 Apr",
      "flags": [
-      "Night illumination - check the 2027 lighting schedule before you go"
+      "MARCH LIGHTING HOURS 18:00-21:00 - set off for 18:00, not 18:30",
+      "In winter the blue surface is under snow - expect the light show, not blue water",
+      "Parking 500 yen per car, free public lot by the Shirogane Tourist Centre",
+      "Free shuttle from Shirogane Onsen village from 1 November",
+      "Stay on the viewing bridge - do not step onto the pond surface"
      ]
     },
     {
