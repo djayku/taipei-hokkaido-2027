@@ -1,0 +1,10 @@
+{
+ "name": "Taipei & Hokkaido 2027",
+ "short_name": "HK Itinerary",
+ "start_url": "./index.html",
+ "display": "standalone",
+ "background_color": "#f6f3ee",
+ "theme_color": "#12100e",
+ "description": "Family itinerary, 27 March - 4 April 2027",
+ "icons": []
+}

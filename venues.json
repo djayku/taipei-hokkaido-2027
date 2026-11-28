@@ -1,0 +1,1843 @@
+{
+ "trip": {
+  "title": "Taipei & Hokkaido",
+  "subtitle": "One Saturday, two islands, five people",
+  "dates": "27 March - 4 April 2027",
+  "family": "2 adults + 3 kids (11, 8, 7)",
+  "hero": [
+   {
+    "label": "Days",
+    "value": "9"
+   },
+   {
+    "label": "Ski days",
+    "value": "3"
+   },
+   {
+    "label": "Onsens",
+    "value": "3"
+   },
+   {
+    "label": "Flights",
+    "value": "3"
+   }
+  ],
+  "windows": [
+   {
+    "day": "Day 0",
+    "label": "Long layover",
+    "detail": "22h10m in Taipei - collect bags, clear immigration, re-check. Treat it as a Taipei day, not a wait."
+   },
+   {
+    "day": "Day 2",
+    "label": "Biggest drive",
+    "detail": "2h 30m from Otaru to Furano, after an early market breakfast. Do it once, in daylight."
+   },
+   {
+    "day": "Day 3",
+    "label": "Spring corduroy",
+    "detail": "Furano Zone only, 09:00-13:30. Kids ski free, adults on the ¥6,000 member rate."
+   },
+   {
+    "day": "Day 4",
+    "label": "Wife's ski day",
+    "detail": "09:00-13:00 on the slopes, then 40 min to Biei for the blue pond and onsen number 2."
+   },
+   {
+    "day": "Day 6",
+    "label": "Drop the car",
+    "detail": "Outlet mall, then hand the minivan back in Sapporo before 19:00 - two rental days and city parking saved."
+   },
+   {
+    "day": "Day 8",
+    "label": "Buffer, then home",
+    "detail": "Airport Express 12:00, butter sand, international terminal by 13:30 for the 16:15 flight."
+   }
+  ],
+  "tips": [
+   "Wife skis 1-2 days only - Day 4 morning is her ski window. Everything else on Day 3 and Day 5 is designed so she has a good day without it.",
+   "Kids 11, 8 and 7 ski free at Furano. Only the two adult tickets cost anything.",
+   "Hong Kong is 1 hour behind Japan and the same as Taiwan. Every clock in this app is local time.",
+   "Japan switches to summer time on 28 March 2027, the morning after the Taipei layover.",
+   "March in Hokkaido is still winter. The snow is deep, the light is low, and the onsens are at their best.",
+   "Verified correction: Otaru Masazushi, Kumagera and Ohiso's main store are all closed on Wednesdays - and 31 March 2027 is a Wednesday. Every one of those days already has a backup dinner.",
+   "Furano's Genghis Khan is called Bonzoku, and its ramen shop is Shina Tora (支那虎), not Torasoba - both are mapped under their real names."
+  ]
+ },
+ "budget": {
+  "note": "Estimates for a family of 5 (2 adults + 3 kids). Lodging is the line that matters: keep it under HK$1,600 per night and the trip lands inside HK$70,000 all-in.",
+  "currency_note": "JPY is the spending currency in Japan; HKD for the Hong Kong and Taiwan legs. Rates are approximate - update before you go.",
+  "rate": {
+   "HKD_JPY": 19.6,
+   "JPY_HKD": 0.051,
+   "as_of": "28 Nov 2026"
+  },
+  "lines": [
+   {
+    "cat": "Flights",
+    "item": "EVA Air return, 5 pax (HKG-TPE-CTS-HKG)",
+    "qty": 5,
+    "jpy": 38000,
+    "hkd": 1950,
+    "note": "Roughly HK$1,950 per person including the TPE segment. Book early - spring is peak."
+   },
+   {
+    "cat": "Lodging",
+    "item": "Taipei, 1 night (airport hotel)",
+    "qty": 1,
+    "jpy": 22000,
+    "hkd": 1150,
+    "note": "Hyatt Regency Taoyuan. Overkill for one night, but it buys a normal body clock after a 22h layover."
+   },
+   {
+    "cat": "Lodging",
+    "item": "Otaru, 1 night (2BR apartment)",
+    "qty": 1,
+    "jpy": 26000,
+    "hkd": 1350,
+    "note": "UCHI Living Stay or Grand Park Otaru. Free parking matters more than the room size."
+   },
+   {
+    "cat": "Lodging",
+    "item": "Furano, 4 nights (2BR serviced condo)",
+    "qty": 4,
+    "jpy": 28000,
+    "hkd": 1450,
+    "note": "Fresh Powder Apartments or Chalet Fuyuri. Kitchen and washer - four nights in one place, no repacking."
+   },
+   {
+    "cat": "Lodging",
+    "item": "Sapporo, 2 nights",
+    "qty": 2,
+    "jpy": 24000,
+    "hkd": 1250,
+    "note": "Minn Sapporo Odori Station or Quintessa. Location beats room size for these two nights."
+   },
+   {
+    "cat": "Transport",
+    "item": "7-seater minivan, 5 days (28 Mar - 2 Apr)",
+    "qty": 5,
+    "jpy": 13000,
+    "hkd": 665,
+    "note": "Noah or Voxy with studless winter tyres and ETC. One-way drop in Sapporo, not back to CTS."
+   },
+   {
+    "cat": "Transport",
+    "item": "Expressway tolls and fuel",
+    "qty": 1,
+    "jpy": 22000,
+    "hkd": 1120,
+    "note": "CTS-Otaru-Furano-Biei-Furano-Sapporo plus the outlet mall. The ETC card handles it."
+   },
+   {
+    "cat": "Skiing",
+    "item": "Adult lift tickets, spring member rate",
+    "qty": 2,
+    "jpy": 6000,
+    "hkd": 310,
+    "note": "Seibu Prince Global Rewards signup gives the ¥6,000 spring rate. Sign up before you travel."
+   },
+   {
+    "cat": "Skiing",
+    "item": "Children's lift passes",
+    "qty": 3,
+    "jpy": 0,
+    "hkd": 0,
+    "note": "Free for all three kids - 11, 8 and 7. Budget nothing."
+   },
+   {
+    "cat": "Skiing",
+    "item": "Ski and boots rental, 3 days, 3 kids",
+    "qty": 9,
+    "jpy": 3500,
+    "hkd": 180,
+    "note": "Reserved in advance at the Furano Zone rental desk. Adult rental ~¥5,000 each if needed."
+   },
+   {
+    "cat": "Onsen",
+    "item": "Onsen 1 - Shisai-no-Yu (day use)",
+    "qty": 5,
+    "jpy": 1078,
+    "hkd": 55,
+    "note": "¥1,540 adult x2, ¥770 child x3 (official day-use rate)."
+   },
+   {
+    "cat": "Onsen",
+    "item": "Onsen 2 - Shirogane Onsen Hotel Park Hills (day use)",
+    "qty": 5,
+    "jpy": 760,
+    "hkd": 39,
+    "note": "¥1,000 adult x2, ¥600 child x3 - or ¥800/¥500 on the discount rate."
+   },
+   {
+    "cat": "Onsen",
+    "item": "Onsen 3 - Furano La Terre (day use)",
+    "qty": 5,
+    "jpy": 700,
+    "hkd": 36,
+    "note": "¥1,000 adult x2, ¥500 child x3. Towel rental is ¥300 extra."
+   },
+   {
+    "cat": "Food",
+    "item": "Breakfasts and lunches, 9 days, 5 pax",
+    "qty": 45,
+    "jpy": 2200,
+    "hkd": 115,
+    "note": "Market breakfasts, lunch sets and noodle bowls. The big shared meals are separate."
+   },
+   {
+    "cat": "Food",
+    "item": "Dinners - 8 evening meals, 5 pax",
+    "qty": 40,
+    "jpy": 5200,
+    "hkd": 265,
+    "note": "Sushi, shabu-shabu, log cabin curry, soup curry, yakiniku. The yakiniku nights set the price."
+   },
+   {
+    "cat": "Food",
+    "item": "Taipei night market snacks and street food",
+    "qty": 10,
+    "jpy": 600,
+    "hkd": 30,
+    "note": "Ningxia night market - oyster omelette, taro balls, rou fan."
+   },
+   {
+    "cat": "Sightseeing",
+    "item": "JR Tower T38 observation deck",
+    "qty": 5,
+    "jpy": 740,
+    "hkd": 38,
+    "note": "Adult ¥740, children ¥320."
+   },
+   {
+    "cat": "Sightseeing",
+    "item": "Shiroi Koibito Park admission",
+    "qty": 5,
+    "jpy": 1600,
+    "hkd": 80,
+    "note": "Chocolate factory and toy museum."
+   },
+   {
+    "cat": "Sightseeing",
+    "item": "Otaru canal, LeTAO, museums, and misc admissions",
+    "qty": 5,
+    "jpy": 1200,
+    "hkd": 60,
+    "note": "Music box museum, glass, pudding, canal walk."
+   },
+   {
+    "cat": "Shopping",
+    "item": "Shopping buffer - outlet mall, Tanukikoji, souvenirs",
+    "qty": 1,
+    "jpy": 60000,
+    "hkd": 3000,
+    "note": "The one line you control. It is deliberately the softest number in the sheet."
+   },
+   {
+    "cat": "Misc",
+    "item": "Travel insurance, SIM cards, pocket wifi, tips",
+    "qty": 5,
+    "jpy": 2800,
+    "hkd": 145,
+    "note": "5 pocket wifi units if the kids each carry one, or 2 shared units."
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "group": "Documents - do these first",
+   "items": [
+    {
+     "id": "c-idp",
+     "text": "1949 IDP for driving in Japan",
+     "done": false,
+     "critical": true,
+     "detail": "Issued in Hong Kong from the Motor Vehicles Department. Bring your HK licence and passport. Japan does not accept the 1968 Vienna IDP, and an IDP is only valid with the national licence you got it against."
+    },
+    {
+     "id": "c-taiwan",
+     "text": "Taiwan Entry Permit for the 22h10m TPE layover",
+     "done": false,
+     "critical": true,
+     "detail": "Because you collect bags at TPE, you clear immigration and need a permit. Apply online through the Taiwan immigration portal before you fly - it is an electronic travel authorisation, not a paper visa."
+    },
+    {
+     "id": "c-vjw",
+     "text": "Visit Japan Web - immigration, customs and tax-free QR codes",
+     "done": false,
+     "critical": true,
+     "detail": "Complete before departure and save the QR codes to each phone's wallet, not just a screenshot. It covers the immigration declaration, the customs declaration and the tax-free shop QR."
+    },
+    {
+     "id": "c-passport",
+     "text": "Passports valid 6+ months, for all five",
+     "done": false,
+     "critical": true,
+     "detail": "Plus a cloud copy of every passport and one printed copy each. The kids' passports expire first - check them now."
+    }
+   ]
+  },
+  {
+   "group": "Bookings and money",
+   "items": [
+    {
+     "id": "c-prince",
+     "text": "Seibu Prince Global Rewards signup for the ¥6,000 spring adult lift tickets",
+     "done": false,
+     "critical": true,
+     "detail": "Sign up before you travel and link the Furano Zone tickets. This is where the ¥6,000 spring adult rate lives - the walk-up price is about ¥9,000 a day."
+    },
+    {
+     "id": "c-ski-rental",
+     "text": "Reserve ski and boots rental for 3 kids x 3 days",
+     "done": false,
+     "detail": "Reserve online ahead. Kids' boots are fitted in person, so leave 30 minutes at the rental desk on the first skiing morning."
+    },
+    {
+     "id": "c-masazushi",
+     "text": "Table reservation - Otaru Masazushi Main Store, private room",
+     "done": false,
+     "detail": "Five people needs the private room. The counter is standing room only. Reserve online."
+    },
+    {
+     "id": "c-tokuju",
+     "text": "Table reservation - Yakiniku Tokuju, private booth",
+     "done": false,
+     "detail": "The farewell dinner. Booths go first on Saturdays in April."
+    },
+    {
+     "id": "c-car",
+     "text": "7-seater minivan: studless winter tyres, ETC card, one-way drop in Sapporo",
+     "done": false,
+     "critical": true,
+     "detail": "Confirm all three in writing with the rental company before you pay. The ETC card must be activated and the drop location must be the Sapporo branch."
+    },
+    {
+     "id": "c-rail",
+     "text": "JR Airport Express tickets and u-seat reservations",
+     "done": false,
+     "detail": "One way to CTS on 4 April. Reserve u-seats online; child fares are half."
+    },
+    {
+     "id": "c-yen",
+     "text": "Cash yen for the markets, plus a card that works in Japan",
+     "done": false,
+     "detail": "Nijo Market and the small stalls in Otaru are cash-first. Get yen before you land."
+    }
+   ]
+  },
+  {
+   "group": "Packing for a Hokkaido spring",
+   "items": [
+    {
+     "id": "c-layers",
+     "text": "Base layers for everyone - it is below freezing on the slopes",
+     "done": false,
+     "detail": "Merino or synthetic base layer, fleece mid, waterproof shell. Cotton is the enemy."
+    },
+    {
+     "id": "c-gloves",
+     "text": "Gloves, goggles, helmets and neck warmers sized for the kids",
+     "done": false,
+     "detail": "Buy the goggles in Japan if you can - US sizing and Asian sizing do not match on kids."
+    },
+    {
+     "id": "c-boots",
+     "text": "Insulated waterproof boots for the kids",
+     "done": false,
+     "detail": "For the canal walk, the outlet mall and the blue pond. The 7-year-old's feet are the limiting factor on every outing."
+    },
+    {
+     "id": "c-onsen",
+     "text": "Onsen towels and swimwear",
+     "done": false,
+     "detail": "Most onsen lend towels, but bring your own for the three day-use visits. Swimwear is required."
+    },
+    {
+     "id": "c-ski-pass",
+     "text": "Ski lift passes and the Seibu Prince Global Rewards card",
+     "done": false,
+     "detail": "Screenshots do not scan. Screenshot the QR and also save the pass to each phone's wallet."
+    },
+    {
+     "id": "c-taxfree",
+     "text": "Passport in a separate bag for tax-free shopping",
+     "done": false,
+     "detail": "The Don Quijote and the outlet shops ask for it at the counter. Not in the same bag as the receipts."
+    }
+   ]
+  },
+  {
+   "group": "Taiwan and transit",
+   "items": [
+    {
+     "id": "c-luggage",
+     "text": "Plan for luggage collection and re-check at TPE",
+     "done": false,
+     "critical": true,
+     "detail": "BR892 and BR116 are separate tickets. You will collect bags, clear immigration with a permit, and re-check for Japan. Budget 3 hours for that loop."
+    },
+    {
+     "id": "c-boarding",
+     "text": "Seats together on all three flight segments",
+     "done": false,
+     "detail": "Request it on each booking. Five people split across the cabin is a bad start to day 0."
+    },
+    {
+     "id": "c-wifi",
+     "text": "Pocket wifi or eSIM for the whole trip",
+     "done": false,
+     "detail": "If you take a pocket wifi, it is picked up and returned in Japan, not Hong Kong. The return deadline is printed on the box."
+    }
+   ]
+  }
+ ],
+ "days": [
+  {
+   "id": "day0",
+   "n": "Day 0",
+   "date": "Mar 27",
+   "dow": "Sat",
+   "place": "Taipei",
+   "tz": "HKT",
+   "title": "Landing, 22h layover, Ningxia night market",
+   "note": "22h10m in TPE - you collect bags and re-check, so treat it as a full day, not a connection.",
+   "items": [
+    {
+     "id": "d0-flight1",
+     "time": "10:10",
+     "name": "EVA Air BR892 HKG to TPE",
+     "jp": "BR892",
+     "photos": [
+      "EVA Air Boeing 777",
+      "Taiwan Taoyuan International Airport terminal"
+     ],
+     "maps": "EVA Air BR892 Hong Kong International to Taiwan Taoyuan",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "Flight",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥¥¥",
+     "duration": "2h 05m",
+     "why": "Departs 10:10 and lands 12:00 - the timing is generous on purpose, because the next 22 hours are not.",
+     "tip": "Kids: 3h+ on a plane before a layover this long. Pack one change of clothes each in hand luggage.",
+     "hours": "Depart 10:10 / arrive 12:00",
+     "flags": [
+      "Collect bags - you will need to re-check for BR116"
+     ]
+    },
+    {
+     "id": "d0-layover",
+     "time": "12:00",
+     "name": "Taoyuan Airport layover (22h 10m)",
+     "jp": "桃園空港",
+     "photos": [
+      "Taiwan Taoyuan International Airport",
+      "Taipei Taiwan street night"
+     ],
+     "maps": "Taiwan Taoyuan International Airport",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "Transfer",
+     "kid": 2,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "22h 10m",
+     "why": "Because bags are collected, this needs a Taiwan Entry Permit - the luggage never makes the connection on its own.",
+     "tip": "Wife: this is the one genuinely dead day. Treat it as a Taipei preview, not a travel day.",
+     "hours": "22h 10m (12:00 -> 10:10 next day)",
+     "flags": [
+      "Taiwan Entry Permit needed",
+      "Bag re-check for BR116"
+     ]
+    },
+    {
+     "id": "d0-hotel",
+     "time": "15:00",
+     "name": "Check in: Hyatt Regency Taoyuan Airport",
+     "jp": "台北君悅桃園機場飯店",
+     "photos": [
+      "Hyatt Regency Taoyuan",
+      "airport hotel room"
+     ],
+     "maps": "Hyatt Regency Taoyuan International Airport",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "Airport shuttle",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥¥¥",
+     "duration": "Overnight",
+     "why": "Sleeping at the airport is the right call after a 22h layover - it buys everyone a normal body clock.",
+     "tip": "Alternative if you prefer to be in the city: Caesar Park Taipei Main Station, next to the station for the BR116 transfer.",
+     "hours": "Check-in from 15:00 / check-out 11:00",
+     "flags": []
+    },
+    {
+     "id": "d0-dihua",
+     "time": "16:30",
+     "name": "Dihua Street walk",
+     "jp": "迪化街",
+     "photos": [
+      "Dihua Street Taipei",
+      "Taipei historic street"
+     ],
+     "maps": "Dihua Street Taipei",
+     "cats": [
+      "shopping",
+      "food"
+     ],
+     "drive": "Taxi / MRT",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "1h 15m",
+     "why": "The last of the old Taipei - dried goods, Chinese medicine, and the best mochi in the city.",
+     "tip": "Kids: let them pick a Chinese herbal candy from the jars. Cheap, and they remember it.",
+     "hours": "Shops roughly 10:00-18:00, most closed Sundays",
+     "flags": []
+    },
+    {
+     "id": "d0-ningxia",
+     "time": "17:00",
+     "name": "Ningxia Night Market",
+     "jp": "寧夏夜市",
+     "photos": [
+      "Ningxia Night Market Taipei",
+      "Taipei night market food"
+     ],
+     "maps": "Ningxia Night Market Taipei",
+     "cats": [
+      "food",
+      "shopping"
+     ],
+     "drive": "Walk 6 min from Dihua",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "2h 30m",
+     "why": "Taipei's best street food street, and it is right where you already are.",
+     "tip": "Order the three must-eats below and split them three ways so nobody fights over one bowl.",
+     "hours": "Opens 17:00, stalls run until ~24:00",
+     "flags": [
+      "Open 17:00 - do not arrive early"
+     ]
+    },
+    {
+     "id": "d0-yuanhuan",
+     "time": "17:30",
+     "name": "Yuan Huan Pien oyster omelette",
+     "jp": "圓環邊蚵仔煎",
+     "photos": [
+      "oyster omelette Taiwan",
+      "Taiwan street food pan-fried"
+     ],
+     "maps": "Yuan Huan Bian Oyster Omelette Ningxia Night Market",
+     "cats": [
+      "food"
+     ],
+     "drive": "Walk 3 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "30 min",
+     "why": "The signature dish of the street - oysters, sweet potato starch, crispy edges.",
+     "tip": "Kids: watch it being fried, then eat it like a crepe. Cheaper to share than to order each.",
+     "hours": "17:00-24:00 typical",
+     "flags": []
+    },
+    {
+     "id": "d0-liuyu",
+     "time": "18:15",
+     "name": "Liu Yu Zai taro balls",
+     "jp": "劉玉哉手工芋圓",
+     "photos": [
+      "taro balls bubble tea",
+      "Taiwan bubble tea"
+     ],
+     "maps": "Liu Yu Zai Taro Balls Ningxia Night Market",
+     "cats": [
+      "food"
+     ],
+     "drive": "Walk 2 min",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "25 min",
+     "why": "Boba made with real taro - the texture is the point, chewy rather than jelly.",
+     "tip": "Kids: get the milk tea and taro versions side by side and vote. This is a family court, not a purchase.",
+     "hours": "18:00-24:00 typical",
+     "flags": []
+    },
+    {
+     "id": "d0-fangjia",
+     "time": "19:00",
+     "name": "Fang Jia Lu rou fan",
+     "jp": "方家魯肉飯",
+     "photos": [
+      "braised pork rice Taiwan",
+      "Taiwan pork rice bowl"
+     ],
+     "maps": "Fang Jia Lu Rou Fan Taipei",
+     "cats": [
+      "food"
+     ],
+     "drive": "Taxi 6 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "45 min",
+     "why": "Braised pork rice, the plate that makes a Taipei night market feel like a real meal.",
+     "tip": "Wife: this is a sit-down-ish stop - the braised pork and the greens are the ones to order.",
+     "hours": "11:00-21:00 / until sold out",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "day1",
+   "n": "Day 1",
+   "date": "Mar 28",
+   "dow": "Sun",
+   "place": "Hokkaido",
+   "tz": "JST",
+   "title": "Arrive New Chitose, drive to Otaru, canal at night",
+   "note": "Japan switches to summer time on 28 March 2027, the morning after the Taipei layover. Everything in this app is local time.",
+   "items": [
+    {
+     "id": "d1-flight2",
+     "time": "10:10",
+     "name": "EVA Air BR116 TPE to CTS (New Chitose)",
+     "jp": "BR116",
+     "photos": [
+      "New Chitose Airport interior",
+      "Hokkaido snow covered mountains"
+     ],
+     "maps": "New Chitose Airport",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "Flight",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥¥¥",
+     "duration": "4h 10m",
+     "why": "TPE 10:10 to CTS 15:00 - lands mid-afternoon with the whole of Otaru still ahead of you.",
+     "tip": "Kids: the Japan leg is shorter, so ration the tablets here - you will want them for the drive.",
+     "hours": "Depart 10:10 / arrive 15:00",
+     "flags": []
+    },
+    {
+     "id": "d1-car",
+     "time": "15:30",
+     "name": "Pick up 7-seater minivan at CTS",
+     "jp": "新千歳空港 レンタカー",
+     "photos": [
+      "Toyota Noah minivan",
+      "Toyota Voxy",
+      "winter tyres snow car Japan"
+     ],
+     "maps": "New Chitose Airport car rental counters",
+     "cats": [
+      "logistics",
+      "shopping"
+     ],
+     "drive": "Counter",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥¥¥",
+     "duration": "45 min",
+     "why": "Toyota Noah or Voxy with studless winter tyres and an ETC card - both are non-negotiable here.",
+     "tip": "Check the tyres and the ETC card at the counter, not in the car park. Confirm the ETC card is activated with the rental company.",
+     "hours": "Pickup 15:30 / return by 19:00 on 2 April",
+     "flags": [
+      "Studless winter tyres - verify at pickup",
+      "ETC card required for expressways"
+     ]
+    },
+    {
+     "id": "d1-drive",
+     "time": "16:15",
+     "name": "Drive CTS to Otaru",
+     "jp": "新千歳 → 小樽",
+     "photos": [
+      "Hokkaido winter road snow",
+      "Sasson Expressway"
+     ],
+     "maps": "Otaru",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "75 min",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "1h 15m",
+     "why": "Straight run down the Sasson Expressway - the first real taste of Hokkaido winter driving.",
+     "tip": "Kids: the first 30 minutes is flat city, then it opens up. The fun starts on the expressway.",
+     "hours": "Freeway toll ~¥1,250 one way",
+     "flags": []
+    },
+    {
+     "id": "d1-hotel",
+     "time": "17:30",
+     "name": "UCHI Living Stay Otaru Suitengu",
+     "jp": "内海楼 オタル",
+     "photos": [
+      "Otaru canal warehouses",
+      "apartment interior Japan"
+     ],
+     "maps": "UCHI Living Stay Otaru Suitengu",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "5 min from canal",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥¥¥",
+     "duration": "Overnight",
+     "why": "A 2-bedroom apartment with free parking - the kids get a real bedroom, and the car is not hunted for.",
+     "tip": "Backup: Grand Park Otaru, bigger but pricier and further out from the canal walk.",
+     "hours": "Check-in 15:00 / check-out 11:00",
+     "flags": []
+    },
+    {
+     "id": "d1-masazushi",
+     "time": "18:00",
+     "name": "Otaru Masazushi Main Store",
+     "jp": "小樽政寿司 本店",
+     "photos": [
+      "Otaru sushi",
+      "sushi chef Japan nigiri"
+     ],
+     "maps": "Otaru Masazushi Main Store",
+     "cats": [
+      "food"
+     ],
+     "drive": "Taxi 5 min",
+     "kid": 4,
+     "tabelog": 3.55,
+     "tier": "¥¥¥",
+     "duration": "90 min",
+     "why": "Three and a half stars on Tabelog for good reason - it is the sushi people queue for in Otaru. Private rooms confirmed for groups of 2 to 30.",
+     "tip": "Reserve the private room - five people at the counter is how you lose the evening. It also runs a lunch counter if you want a second shot at it.",
+     "hours": "Dinner 17:00-21:00 (L.O. 20:30). Lunch 11:00-15:00 (L.O. 14:30)",
+     "flags": [
+      "Reserve the private room in advance",
+      "Closed every Wednesday",
+      "Private rooms fit 2-30 people"
+     ]
+    },
+    {
+     "id": "d1-naruto",
+     "time": "18:00",
+     "name": "Wakadori Jidai Naruto Main Store",
+     "jp": "和鳥時代 鳴門 本店",
+     "photos": [
+      "ramen bowl spinach",
+      "Japanese ramen"
+     ],
+     "maps": "Wakadori Jidai Naruto Main Store Otaru",
+     "cats": [
+      "food"
+     ],
+     "drive": "Taxi 5 min",
+     "kid": 4,
+     "tabelog": 3.48,
+     "tier": "¥¥",
+     "duration": "75 min",
+     "why": "The spinach ramen - a whole bowl of green, and the 11-year-old will either love it or refuse it.",
+     "tip": "Good backup if Masazushi is fully booked. The 7-year-old will need help with the noodles.",
+     "hours": "11:00-21:00",
+     "flags": []
+    },
+    {
+     "id": "d1-canal",
+     "time": "20:00",
+     "name": "Otaru Canal walk at night",
+     "jp": "小樽運河",
+     "photos": [
+      "Otaru Canal night",
+      "Otaru canal warehouse"
+     ],
+     "maps": "Otaru Canal",
+     "cats": [
+      "logistics",
+      "shopping"
+     ],
+     "drive": "Walk 3 min",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "45 min",
+     "why": "The warehouses lit up on the canal - and the gas lamps get switched on at dusk.",
+     "tip": "Kids: this is the free, best-mood moment of the whole trip. Then bed, because tomorrow starts early.",
+     "hours": "Lamps lit around dusk ~17:00-18:00",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "day2",
+   "n": "Day 2",
+   "date": "Mar 29",
+   "dow": "Mon",
+   "place": "Furano",
+   "tz": "JST",
+   "title": "Otaru market, drive to Furano, settle into the condo",
+   "note": "Longest driving day of the trip - 2.5 hours from Otaru to Furano. Everything after this is within 30 minutes of the condo.",
+   "items": [
+    {
+     "id": "d2-takeda",
+     "time": "09:15",
+     "name": "Ajidokoro Takeda, Sankaku Market",
+     "jp": "味処 武田",
+     "photos": [
+      "Otaru Sankaku Market",
+      "kaisendon seafood bowl",
+      "crab kaisendon"
+     ],
+     "maps": "Ajidokoro Takeda Otaru Sankaku Market",
+     "cats": [
+      "food"
+     ],
+     "drive": "Walk 1 min from JR Otaru",
+     "kid": 4,
+     "tabelog": 3.49,
+     "tier": "¥¥",
+     "duration": "60 min",
+     "why": "Tatami seating, and a kaisendon that is the freshest thing you will eat in Japan.",
+     "tip": "Arrive 09:15. By 10:30 the queue is 90 minutes. Come early and you eat immediately.",
+     "hours": "07:00-16:00",
+     "flags": [
+      "Arrive by 09:15 - queues reach 90 min by mid-morning"
+     ]
+    },
+    {
+     "id": "d2-sakaimachi",
+     "time": "10:30",
+     "name": "Sakaimachi Street",
+     "jp": "堺町通",
+     "photos": [
+      "Sakaimachi Street Otaru",
+      "Otaru historic street shopping"
+     ],
+     "maps": "Sakaimachi Street Otaru",
+     "cats": [
+      "shopping"
+     ],
+     "drive": "Walk",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "1h 30m",
+     "why": "The old merchant street - glass, music boxes, and pudding, all in one walkable block.",
+     "tip": "Kids: the glass blowers will let them hold a hot piece. The music box museum is the one that holds their attention.",
+     "hours": "Most shops 09:00-18:00",
+     "flags": []
+    },
+    {
+     "id": "d2-kitaiichi",
+     "time": "10:45",
+     "name": "Kitaichi Glass",
+     "jp": "北一硝子",
+     "photos": [
+      "Kitaichi Glass Otaru",
+      "Otaru blue glass",
+      "warabi mochi"
+     ],
+     "maps": "Kitaichi Glass Otaru",
+     "cats": [
+      "shopping"
+     ],
+     "drive": "Walk 2 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "30 min",
+     "why": "The blue glass and the warabi mochi - Otaru's two most famous exports, in one shop.",
+     "tip": "Kids: the warabi mochi tasting is free and they will try every sample.",
+     "hours": "09:00-18:00",
+     "flags": []
+    },
+    {
+     "id": "d2-musicbox",
+     "time": "11:15",
+     "name": "Otaru Music Box Museum",
+     "jp": "小樽音楽盒堂",
+     "photos": [
+      "Otaru Music Box Museum",
+      "music box Japan"
+     ],
+     "maps": "Otaru Music Box Museum",
+     "cats": [
+      "shopping"
+     ],
+     "drive": "Walk 3 min",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "40 min",
+     "why": "Thousands of music boxes playing at once. The 7-year-old will not want to leave.",
+     "tip": "Kids: the best stop of the trip for the 7-year-old. Build in 40 minutes and do not rush it. Admission is free - it is a shop that happens to be a museum.",
+     "hours": "09:00-18:00 (2nd and 3rd floors close 17:45). No closing days",
+     "flags": [
+      "Free admission - it is a working shop, not a ticketed museum"
+     ]
+    },
+    {
+     "id": "d2-letao",
+     "time": "11:55",
+     "name": "LeTAO Pathos",
+     "jp": "ルタオ パロス",
+     "photos": [
+      "LeTAO pudding",
+      "pudding dessert Otaru"
+     ],
+     "maps": "LeTAO Pathos Otaru",
+     "cats": [
+      "food",
+      "shopping"
+     ],
+     "drive": "Walk 1 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "25 min",
+     "why": "The double-fromage pudding that built LeTAO's reputation - the original, in Otaru.",
+     "tip": "Kids: a pudding each, eaten on the spot. Cheaper than any gift shop version.",
+     "hours": "09:00-18:00",
+     "flags": []
+    },
+    {
+     "id": "d2-drive",
+     "time": "13:30",
+     "name": "Drive Otaru to Furano",
+     "jp": "小樽 → 富良野",
+     "photos": [
+      "Lake Toya Hokkaido",
+      "Mt Asahidake Hokkaido",
+      "Hokkaido winter landscape"
+     ],
+     "maps": "Furano Hokkaido",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "2h 30m",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "2h 30m",
+     "why": "Past Lake Toya and up into the Tokachi foothills - the landscape changes completely in an hour.",
+     "tip": "Do the driving on the way up and let the kids watch Mt. Asahidake appear. Best car hour of the trip.",
+     "hours": "Tolls ~¥3,400 one way",
+     "flags": []
+    },
+    {
+     "id": "d2-hotel",
+     "time": "16:00",
+     "name": "Fresh Powder Apartments & Chalet",
+     "jp": "フレッシュパウダ Apartments",
+     "photos": [
+      "Furano Hokkaido town",
+      "Furano winter town",
+      "Hokkaido chalet snow"
+     ],
+     "maps": "Fresh Powder Apartments Furano",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "5 min from Furano Station",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥¥¥",
+     "duration": "4 nights",
+     "why": "A serviced 2-bedroom condo with a kitchen and a washer - four nights in one place means no repacking.",
+     "tip": "Alternative: Chalet Fuyuri. Both have free parking, which is the actual luxury in Furano.",
+     "hours": "Nights of 29 Mar - 2 Apr (4 nights)",
+     "flags": [
+      "Free parking - no hotel car hunt"
+     ]
+    },
+    {
+     "id": "d2-kumagera",
+     "time": "19:00",
+     "name": "Kumagera",
+     "jp": "くまげら",
+     "photos": [
+      "Furano wagyu beef bowl",
+      "omu curry Japan",
+      "Hokkaido cheese tofu"
+     ],
+     "maps": "Kumagera Furano",
+     "cats": [
+      "food"
+     ],
+     "drive": "Taxi 5 min",
+     "kid": 4,
+     "tabelog": 3.54,
+     "tier": "¥¥¥",
+     "duration": "90 min",
+     "why": "A converted house with a wagyu roast beef bowl, cheese tofu and omu-curry. It cooks with the local landscape.",
+     "tip": "Kids: the cheese tofu is the safe order. It is closed on Wednesdays - so on 31 March, skip it.",
+     "hours": "11:30-21:30 (L.O. 21:00), closed Wednesdays",
+     "flags": [
+      "Closed Wednesdays - not available on 31 Mar",
+      "Reservations close at 21:00 the day before"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day3",
+   "n": "Day 3",
+   "date": "Mar 30",
+   "dow": "Tue",
+   "place": "Furano",
+   "tz": "JST",
+   "title": "Ski day 1 - Furano Zone only, and onsen number 1",
+   "note": "Kitanomine Zone closes 21 March 2027, so Furano Zone only. Spring hours 09:00-16:00, and the spring corduroy at 09:00 is the whole point.",
+   "items": [
+    {
+     "id": "d3-ski",
+     "time": "09:00",
+     "name": "Ski day 1 - Furano Zone",
+     "jp": "富良野スキー場",
+     "photos": [
+      "Furano Ski Resort",
+      "skiing Japan powder snow",
+      "ski resort Hokkaido"
+     ],
+     "maps": "Furano Ski Resort Furano Zone",
+     "cats": [
+      "skiing"
+     ],
+     "drive": "Ski shuttle 10 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥¥",
+     "duration": "09:00-13:30",
+     "why": "Eleven-year-old, eight-year-old and mum on the slopes by 09:00. Spring corduroy does not last.",
+     "tip": "Kids ski free. Adults are on the ¥6,000 spring member rate - sign up for Seibu Prince Global Rewards before you go.",
+     "hours": "09:00-16:00 (spring season from 23 Mar)",
+     "flags": [
+      "Furano Zone only - Kitanomine closed 21 Mar",
+      "Kids free - adults ¥6,000 spring member rate"
+     ]
+    },
+    {
+     "id": "d3-ningle",
+     "time": "10:00",
+     "name": "Ningle Terrace artisan cabins",
+     "jp": "ニングルテラス",
+     "photos": [
+      "Ningle Terrace Furano",
+      "Hokkaido birch forest winter",
+      "wooden craft workshop Japan"
+     ],
+     "maps": "Ningle Terrace Furano",
+     "cats": [
+      "shopping"
+     ],
+     "drive": "Taxi 10 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "2h",
+     "why": "Log cabins in a birch forest, each one a different maker - wool, leather, wood, glass.",
+     "tip": "Wife: this is your day while the kids ski. Take the shuttle, browse slowly, and buy nothing you cannot carry.",
+     "hours": "10:00-17:00 typically, seasonal",
+     "flags": []
+    },
+    {
+     "id": "d3-cheese",
+     "time": "11:30",
+     "name": "Furano Cheese Factory",
+     "jp": "富良野チーズ工房",
+     "photos": [
+      "Furano Cheese Factory",
+      "cheese factory Hokkaido",
+      "soft serve ice cream Japan"
+     ],
+     "maps": "Furano Cheese Factory",
+     "cats": [
+      "shopping",
+      "food"
+     ],
+     "drive": "Taxi 5 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "1h",
+     "why": "A butter and ice cream workshop - the kids make something and eat it, which is a good afternoon whatever the weather.",
+     "tip": "Wife: pair it with Ningle Terrace - both are on the same side of the valley.",
+     "hours": "10:00-17:00",
+     "flags": []
+    },
+    {
+     "id": "d3-onsen",
+     "time": "13:00",
+     "name": "Onsen 1 - Shisai-no-Yu, Shin Furano Prince Hotel",
+     "jp": "紫彩の湯 新富良野プリンスホテル",
+     "photos": [
+      "Furano onsen",
+      "onsen rotenburo snow",
+      "Japanese hot spring bath"
+     ],
+     "maps": "Shisai-no-Yu Shin Furano Prince Hotel Furano",
+     "cats": [
+      "onsen"
+     ],
+     "drive": "Taxi 10 min",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "2h 30m",
+     "why": "Three different baths, one hotel, and it is where the Seibu Prince lift tickets connect.",
+     "tip": "Kids: the open-air bath in the middle of the day is empty and glorious. Tubs are small - a 7-year-old goes in with a parent.",
+     "hours": "Day use - adult ¥1,540 / child ¥770",
+     "flags": [
+      "Day use",
+      "Adult ¥1,540 / child ¥770 (official day-use rate)"
+     ]
+    },
+    {
+     "id": "d3-doxon",
+     "time": "19:00",
+     "name": "Furano Yuiga Doxon",
+     "jp": "富良野遊戯洞玄",
+     "photos": [
+      "log cabin restaurant Hokkaido",
+      "Hokkaido sausage",
+      "curry rice bowl Japan"
+     ],
+     "maps": "Furano Yuiga Doxon",
+     "cats": [
+      "food"
+     ],
+     "drive": "Taxi 8 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥¥",
+     "duration": "90 min",
+     "why": "A log cabin with log-cabin curry and sausages - the most Hokkaido dinner you will eat all week.",
+     "tip": "Kids: the sausage plate is the order. The cabin is warm, wooden and dark - it feels like a proper winter evening.",
+     "hours": "Evenings from 17:00-21:00 typical",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "day4",
+   "n": "Day 4",
+   "date": "Mar 31",
+   "dow": "Wed",
+   "place": "Biei",
+   "tz": "JST",
+   "title": "Ski day 2 - wife joins the slopes - then Biei and the blue pond",
+   "note": "The one day mum skis. Ski the morning, then 40 minutes to Biei for onsen number 2 and the illuminated blue pond at dusk.",
+   "items": [
+    {
+     "id": "d4-ski",
+     "time": "09:00",
+     "name": "Ski day 2 - wife joins the slopes",
+     "jp": "富良野スキー場",
+     "photos": [
+      "Furano Ski Resort",
+      "family skiing Japan",
+      "ski lift Hokkaido"
+     ],
+     "maps": "Furano Ski Resort Furano Zone",
+     "cats": [
+      "skiing"
+     ],
+     "drive": "Ski shuttle 10 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥¥",
+     "duration": "09:00-13:00",
+     "why": "Mum gets her one proper ski day, and it is the good one - spring snow, short lift queues, warm sun.",
+     "tip": "Mum: this is your day. Everyone else can do the Blue Pond and the onsen without you, then meet you at 13:00.",
+     "hours": "09:00-16:00 (spring season)",
+     "flags": [
+      "Wife joins 09:00-13:00"
+     ]
+    },
+    {
+     "id": "d4-drive",
+     "time": "13:30",
+     "name": "Drive Furano to Biei",
+     "jp": "富良野 → 美瑛",
+     "photos": [
+      "Biei Hokkaido landscape",
+      "Tokachi mountain Hokkaido",
+      "Hokkaido poplar trees winter"
+     ],
+     "maps": "Biei Hokkaido",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "40 min",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "40 min",
+     "why": "Forty minutes across the Tokachi foothills to a completely different landscape - poplar rows and open fields.",
+     "tip": "Kids: this is the prettiest drive of the trip. Pull over at the Biei area viewpoints if the light is good.",
+     "hours": "Free road, no toll",
+     "flags": []
+    },
+    {
+     "id": "d4-onsen",
+     "time": "14:00",
+     "name": "Onsen 2 - Shirogane Onsen Hotel Park Hills",
+     "jp": "白金泉 美瑛",
+     "photos": [
+      "Shirogane Onsen",
+      "onsen snowy gorge",
+      "rotenburu Biei"
+     ],
+     "maps": "Biei Shirogane Onsen Hotel Park Hills",
+     "cats": [
+      "onsen"
+     ],
+     "drive": "5 min from Biei centre",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "3h",
+     "why": "Day use from 11:00 to 21:00, with a snowy mountain gorge rotenburo above the valley floor.",
+     "tip": "Kids: the outdoor bath in the gorge is the best of the three onsens - go at dusk when the snow is falling.",
+     "hours": "Day use 11:00-21:00 - adult ¥1,000 / child ¥600 (¥800 / ¥500 on the discount rate)",
+     "flags": [
+      "Day use",
+      "Adult ¥1,000 / child ¥600 official",
+      "Weekday discount ¥800 / ¥500",
+      "Towels: face ¥220, bath towel ¥330"
+     ]
+    },
+    {
+     "id": "d4-bluepond",
+     "time": "18:30",
+     "name": "Shirogane Blue Pond, illuminated",
+     "jp": "白金青い池",
+     "photos": [
+      "Shirogane Blue Pond",
+      "Biei blue pond night",
+      "blue pond reflection snow"
+     ],
+     "maps": "Shirogane Blue Pond Biei",
+     "cats": [
+      "logistics",
+      "shopping"
+     ],
+     "drive": "Taxi 8 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "1h",
+     "why": "Frozen blue water, lit at night, against black mountains. It is the single most beautiful image of this trip.",
+     "tip": "Kids: give them 15 minutes at the pond and keep the rest for the onsen. Cold hands, warm bath after.",
+     "hours": "Daytime 09:00-17:00 / illumination ~17:00-21:00 (winter season)",
+     "flags": [
+      "Night illumination - check the 2027 lighting schedule before you go"
+     ]
+    },
+    {
+     "id": "d4-dinner",
+     "time": "19:30",
+     "name": "Sennari 千成 shabu-shabu",
+     "jp": "千成 富良野",
+     "photos": [
+      "shabu shabu hotpot",
+      "Hokkaido shabu shabu",
+      "Japanese hot pot table"
+     ],
+     "maps": "千成 涮涮鍋 富良野",
+     "cats": [
+      "food"
+     ],
+     "drive": "Drive 40 min back",
+     "kid": 4,
+     "tabelog": 3.45,
+     "tier": "¥¥",
+     "duration": "90 min",
+     "why": "Shabu-shabu at the back of the house - the hotpot is genuinely fun for children to assemble at the table.",
+     "tip": "Kids: they cook their own slices in the broth. The single best meal to let them run. Note the Furano branch is 千成 - the せんなり in Kita 24-jo is a different restaurant in Sapporo.",
+     "hours": "Dinner only 17:00-22:00. Irregular closure - always reserve",
+     "flags": [
+      "Kumagera closed Wednesdays - this is the alternative",
+      "Dinner only - no lunch service",
+      "Irregular closing days - call ahead"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day5",
+   "n": "Day 5",
+   "date": "Apr 1",
+   "dow": "Thu",
+   "place": "Furano",
+   "tz": "JST",
+   "title": "Ski day 3, return the rentals, onsen number 3",
+   "note": "Last ski day. Morning and early afternoon session, then hand the gear back - the gear return desk is the long pole, not the skiing.",
+   "items": [
+    {
+     "id": "d5-ski",
+     "time": "09:00",
+     "name": "Ski day 3 - morning session, then return rentals",
+     "jp": "富良野スキー場",
+     "photos": [
+      "Furano Ski Resort",
+      "ski school children Japan",
+      "snow park kids skiing"
+     ],
+     "maps": "Furano Ski Resort Furano Zone",
+     "cats": [
+      "skiing"
+     ],
+     "drive": "Ski shuttle 10 min",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥¥",
+     "duration": "09:00-13:30",
+     "why": "Third and final ski day. Then the gear back - do not leave it to the last hour.",
+     "tip": "Kids: the third day is the one where they stop being cold and start being good. That is the whole trip in one afternoon.",
+     "hours": "09:00-16:00 (spring season)",
+     "flags": [
+      "Plan the rental return for 14:00, not 16:00"
+     ]
+    },
+    {
+     "id": "d5-onsen",
+     "time": "15:00",
+     "name": "Onsen 3 - Furano La Terre",
+     "jp": "富良野ラ・KP",
+     "photos": [
+      "Furano La Terre Onsen",
+      "onsen open air bath snow",
+      "Japanese spa bath"
+     ],
+     "maps": "Spa Hotel Resort Furano La Terre Nakafurano",
+     "cats": [
+      "onsen"
+     ],
+     "drive": "Taxi 15 min",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "3h",
+     "why": "Fifteen different baths and a Tokachi mountain view. The cheapest of the three and the one with the most variety.",
+     "tip": "Kids: try three different baths together and let them keep score. La Terre is in Nakafurano - it is a taxi, not a walk.",
+     "hours": "Day use 10:00-22:00, last entry 21:00 - adult ¥1,000 / child ¥500, towel ¥300 extra",
+     "flags": [
+      "Day use",
+      "Adult ¥1,000 / child ¥500",
+      "Towel rental ¥300 extra",
+      "Nakafurano - 15 min by taxi"
+     ]
+    },
+    {
+     "id": "d5-ramen",
+     "time": "19:00",
+     "name": "Ramen Shina Tora",
+     "jp": "らぁめん支那虎",
+     "photos": [
+      "Hokkaido torasoba ramen",
+      "ramen noodles bowl",
+      "shio ramen Japan"
+     ],
+     "maps": "支那虎 富良野 ラーメン",
+     "cats": [
+      "food"
+     ],
+     "drive": "Taxi 8 min",
+     "kid": 4,
+     "tabelog": 3.5,
+     "tier": "¥",
+     "duration": "60 min",
+     "why": "Torasoba is a Hokkaido dish - thick, flat noodles in a soy-miso broth that is properly rich. This is the city's one 支那そば house.",
+     "tip": "Kids: order the smaller bowls. The 7-year-old will not finish a large one and will not admit it.",
+     "hours": "11:00-20:30, closed Mondays",
+     "flags": [
+      "Closed Mondays - open on 1 April (Thu)",
+      "Afternoon break 14:30-17:00 - go at lunch or after 17:00"
+     ]
+    },
+    {
+     "id": "d5-genghis",
+     "time": "19:00",
+     "name": "Local Genghis Khan (Bonzoku)",
+     "jp": "たにじん・盆賊衆",
+     "photos": [
+      "yakiniku grill Japan",
+      "Hokkaido lamb BBQ",
+      "Japanese charcoal grill"
+     ],
+     "maps": "たにじん 盆賊衆 富良野",
+     "cats": [
+      "food"
+     ],
+     "drive": "Taxi 8 min",
+     "kid": 4,
+     "tabelog": 3.52,
+     "tier": "¥¥",
+     "duration": "75 min",
+     "why": "The cheap, brilliant fallback - lamb on a grill in a room that smells of charcoal.",
+     "tip": "Kids: grilled lamb, rice, and a shabu-shabu pot if they are cautious. No translation needed.",
+     "hours": "17:00-21:00, entry until 19:30, food L.O. 20:00, drinks L.O. 20:30",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "day6",
+   "n": "Day 6",
+   "date": "Apr 2",
+   "dow": "Fri",
+   "place": "Sapporo",
+   "tz": "JST",
+   "title": "Outlet shopping, drop the car, and move into Sapporo",
+   "note": "Drive out of Furano in the morning, shop the outlet, hand the minivan back in Sapporo before 19:00 - that saves two days of rental and the cost of parking in the city.",
+   "items": [
+    {
+     "id": "d6-drive",
+     "time": "09:30",
+     "name": "Drive Furano to Sapporo-Kitahiroshima",
+     "jp": "富良野 → 北広島",
+     "photos": [
+      "Hokkaido winter road",
+      "snow covered rice fields Hokkaido"
+     ],
+     "maps": "Mitsui Outlet Park Sapporo-Kitahiroshima",
+     "cats": [
+      "logistics",
+      "shopping"
+     ],
+     "drive": "2h 15m",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "2h 15m",
+     "why": "Down and along the coast to the outlet mall - and it is on the way to Sapporo, not a detour.",
+     "tip": "Kids: this is the longest drive of the trip. Fill the tank in Furano before you leave.",
+     "hours": "Tolls ~¥4,000 one way",
+     "flags": []
+    },
+    {
+     "id": "d6-outlet",
+     "time": "11:45",
+     "name": "Mitsui Outlet Park Sapporo-Kitahiroshima",
+     "jp": "三井アウトレットパーク 札幌北広島",
+     "photos": [
+      "Mitsui Outlet Park",
+      "outlet mall shopping",
+      "Mitsui Outlet Park Sapporo Kitahiroshima"
+     ],
+     "maps": "Mitsui Outlet Park Sapporo-Kitahiroshima",
+     "cats": [
+      "shopping"
+     ],
+     "drive": "On site",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥¥",
+     "duration": "3h",
+     "why": "Every Japanese brand outlet under one roof, with a food court that is cheaper and better than Sapporo.",
+     "tip": "Wife: this is your day too - the winter coat shop is the reason to come. Set a meeting time, the kids will find the arcade.",
+     "hours": "Shops 10:00-20:00 / food court 10:30-21:00",
+     "flags": []
+    },
+    {
+     "id": "d6-dropoff",
+     "time": "17:00",
+     "name": "Return the 7-seater in Sapporo, check in",
+     "jp": "札幌 返却",
+     "photos": [
+      "car rental return airport Japan",
+      "Toyota Noah"
+     ],
+     "maps": "Sapporo car rental return locations",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "30 min",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥¥¥",
+     "duration": "90 min",
+     "why": "Return the car before 19:00 - two days of rental saved, and no city parking to argue with.",
+     "tip": "Keep the fuel receipt - Japanese rental companies check the tank at return. The ETC card is handed back with the keys.",
+     "hours": "Return by 19:00",
+     "flags": [
+      "Return before 19:00 - saves 2 rental days",
+      "Refuel before returning",
+      "ETC card returned with the keys"
+     ]
+    },
+    {
+     "id": "d6-hotel",
+     "time": "17:30",
+     "name": "Check in: Minn Sapporo Odori Station",
+     "jp": "ミン札幌大通駅前",
+     "photos": [
+      "Sapporo Odori street",
+      "Sapporo city night",
+      "Sapporo Tower"
+     ],
+     "maps": "Minn Sapporo Odori Station",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "Walk from station",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥¥",
+     "duration": "2 nights",
+     "why": "Right at Odori Station, so the last two days are walkable and the airport train is on the doorstep.",
+     "tip": "Alternative: Quintessa Hotel Sapporo or Bespoke Hotel Sapporo, both more central for Tanukikoji.",
+     "hours": "Nights of 2-4 April (2 nights)",
+     "flags": []
+    },
+    {
+     "id": "d6-garaku",
+     "time": "17:30",
+     "name": "Soup Curry GARAKU Sapporo Main Store",
+     "jp": "スープカレー ガラク",
+     "photos": [
+      "soup curry Sapporo",
+      "soup curry bowl",
+      "Japanese curry rice"
+     ],
+     "maps": "Soup Curry GARAKU Sapporo Main Store",
+     "cats": [
+      "food"
+     ],
+     "drive": "Walk 8 min",
+     "kid": 4,
+     "tabelog": 3.68,
+     "tier": "¥",
+     "duration": "60 min",
+     "why": "Sapporo's soup curry is a category of its own, and 3.68 on Tabelog is the highest rating of anything on this trip.",
+     "tip": "Go at 17:30 - it is the dinner hour and the queue is the price of admission. The 7-year-old will love the thick soup.",
+     "hours": "Lunch 11:30-15:30 (L.O. 15:00) / Dinner 17:00-21:00 (L.O. 20:30). Irregular closure",
+     "flags": [
+      "Arrive 17:30 - it is the peak and it sells out",
+      "Closes when the soup runs out - often before 21:00",
+      "Irregular closing days"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day7",
+   "n": "Day 7",
+   "date": "Apr 3",
+   "dow": "Sat",
+   "place": "Sapporo",
+   "tz": "JST",
+   "title": "Chocolate factory, market crab, Tanukikoji and the night view",
+   "note": "The big city day. Everything is within a short walk of the Odori hotel - the only day with no driving at all.",
+   "items": [
+    {
+     "id": "d7-koibito",
+     "time": "10:00",
+     "name": "Shiroi Koibito Park",
+     "jp": "白い恋人パーク",
+     "photos": [
+      "Shiroi Koibito Park",
+      "Hokkaido chocolate factory",
+      "toy museum Japan"
+     ],
+     "maps": "Shiroi Koibito Park Sapporo",
+     "cats": [
+      "shopping"
+     ],
+     "drive": "Taxi 20 min",
+     "kid": 5,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "2h 30m",
+     "why": "A chocolate factory and a toy museum - the combination works on every age in the family at once.",
+     "tip": "Kids: the toy museum is the reason for the 7-year-old; the factory line is the reason for the adults. Last paid entry is 16:30, so do not dawdle.",
+     "hours": "10:00-18:00, last paid entry 16:30",
+     "flags": [
+      "Last paid entry 16:30"
+     ]
+    },
+    {
+     "id": "d7-nijo",
+     "time": "13:00",
+     "name": "Nijo Market",
+     "jp": "二条市場",
+     "photos": [
+      "Nijo Market Sapporo",
+      "Sapporo market seafood",
+      "Hokkaido market stall"
+     ],
+     "maps": "Nijo Market Sapporo",
+     "cats": [
+      "food",
+      "shopping"
+     ],
+     "drive": "Taxi 15 min",
+     "kid": 4,
+     "tabelog": 3.45,
+     "tier": "¥¥",
+     "duration": "90 min",
+     "why": "Sapporo's old market - crab, kaisendon, and the two stalls below that are worth the queue.",
+     "tip": "Kids: the crab leg is the expensive one - buy one and split it four ways. Ohiso for the kaisendon, Donburi Chaya for the rest.",
+     "hours": "Stores typically 09:00-18:00, best 10:00-16:00",
+     "flags": []
+    },
+    {
+     "id": "d7-ohiso",
+     "time": "13:15",
+     "name": "Ohiso kaisendon",
+     "jp": "お刺身 青海島",
+     "photos": [
+      "kaisendon bowl",
+      "seafood rice bowl Japan",
+      "salmon roe rice"
+     ],
+     "maps": "Ohiso Nijo Market Sapporo",
+     "cats": [
+      "food"
+     ],
+     "drive": "Walk 2 min",
+     "kid": 4,
+     "tabelog": 3.52,
+     "tier": "¥¥",
+     "duration": "30 min",
+     "why": "One of Sapporo's best kaisendon counters - the rice, the fish and the wasabi all matter.",
+     "tip": "Kids: the bowl is bigger than it looks. Order one for the table and split it.",
+     "hours": "Mon-Sat 7:30-15:30 (L.O. 15:00) and 17:00-21:00 (L.O. 20:30). Sun/holidays 7:30-15:30 only",
+     "flags": [
+      "Main store closed Wednesdays",
+      "Sunday is breakfast and lunch only - no dinner service"
+     ]
+    },
+    {
+     "id": "d7-donburi",
+     "time": "13:45",
+     "name": "Donburi Chaya",
+     "jp": "どんぶり茶屋",
+     "photos": [
+      "donburi rice bowl",
+      "grilled crab Japan",
+      "Sapporo food stall"
+     ],
+     "maps": "Donburi Chaya Nijo Market Sapporo",
+     "cats": [
+      "food"
+     ],
+     "drive": "Walk 2 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "30 min",
+     "why": "Grilled crab and a donburi - the cooked end of the market, which is what most kids actually want.",
+     "tip": "Kids: this is the one they will finish. Crab and rice, no knife needed.",
+     "hours": "Market hours, typically 09:00-17:00",
+     "flags": []
+    },
+    {
+     "id": "d7-tanukikoji",
+     "time": "15:30",
+     "name": "Tanukikoji Shopping Street",
+     "jp": "狸小路",
+     "photos": [
+      "Tanukikoji Shopping Street",
+      "Sapporo shopping arcade",
+      "Don Quijote Sapporo"
+     ],
+     "maps": "Tanukikoji Shopping Street Sapporo",
+     "cats": [
+      "shopping"
+     ],
+     "drive": "Walk from hotel",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "2h",
+     "why": "The covered arcade behind the clock tower - Don Quijote, drugstores and the tax-free counter all under one roof.",
+     "tip": "Wife: tax-free shopping needs a passport at the counter. Do not pack the passport in the shop bag.",
+     "hours": "Stores typically 10:00-22:00",
+     "flags": []
+    },
+    {
+     "id": "d7-jrtower",
+     "time": "18:00",
+     "name": "JR Tower T38 Observation Deck",
+     "jp": "JRタワー T38",
+     "photos": [
+      "Sapporo night view from tower",
+      "Sapporo skyline night",
+      "JR Tower Sapporo"
+     ],
+     "maps": "Sapporo JR Tower T38 Observation Deck",
+     "cats": [
+      "shopping"
+     ],
+     "drive": "Walk 5 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "1h",
+     "why": "Sapporo at night from 38 floors up. Open until 22:00, so it works after dinner.",
+     "tip": "Kids: the deck is glass and it is cold. Go for the lights, not for the view in daylight. Mt. Moiwa Ropeway is closed until 29 April, so the ropeway is not an alternative.",
+     "hours": "10:00-22:00, last entry 21:30 - ¥740 adult",
+     "flags": [
+      "Mt. Moiwa Ropeway closed for maintenance until 29 Apr 2027"
+     ]
+    },
+    {
+     "id": "d7-tokuju",
+     "time": "19:00",
+     "name": "Yakiniku Tokuju (Sapporo Station / Shinra-tei)",
+     "jp": "焼肉 徳久",
+     "photos": [
+      "yakiniku grill table",
+      "Japanese barbecue beef",
+      "private booth restaurant Japan"
+     ],
+     "maps": "Yakiniku Tokuju Sapporo",
+     "cats": [
+      "food"
+     ],
+     "drive": "Walk 5 min",
+     "kid": 5,
+     "tabelog": 3.52,
+     "tier": "¥¥¥",
+     "duration": "2h",
+     "why": "The farewell yakiniku - quality beef, and a private booth so five people can eat without shouting.",
+     "tip": "Kids: the kids' menu is real yakiniku, not fried rice. Reserve the booth.",
+     "hours": "11:30-23:00",
+     "flags": [
+      "Reserve a private booth"
+     ]
+    },
+    {
+     "id": "d7-genghis",
+     "time": "19:00",
+     "name": "Sapporo Beer Garden Genghis Khan Hall",
+     "jp": "札幌ビアガーデン",
+     "photos": [
+      "Genghis Khan restaurant",
+      "Susukino night Sapporo",
+      "yakiniku table"
+     ],
+     "maps": "Genghis Khan Beer Garden Sapporo Susukino",
+     "cats": [
+      "food"
+     ],
+     "drive": "Walk 12 min",
+     "kid": 4,
+     "tabelog": 3.52,
+     "tier": "¥¥",
+     "duration": "1h 45m",
+     "why": "The open-air beer hall in Susukino - lamb and grilled skewers under the tent.",
+     "tip": "Wife: this one needs a taxi home. Two beers and a 20-minute walk in the cold is a bad idea.",
+     "hours": "11:30-21:00",
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "day8",
+   "n": "Day 8",
+   "date": "Apr 4",
+   "dow": "Sun",
+   "place": "Departure",
+   "tz": "JST",
+   "title": "Airport Express, butter sand, and home",
+   "note": "Leave the hotel at 11:15 with bags already bought. The 2h45m buffer in front of BR115 is the safety margin - do not spend it.",
+   "items": [
+    {
+     "id": "d8-express",
+     "time": "12:00",
+     "name": "JR Rapid Airport Express to CTS",
+     "jp": "JR快速エアポートエクスプレス",
+     "photos": [
+      "JR Sapporo station",
+      "airport express train Japan",
+      "Sapporo station platform"
+     ],
+     "maps": "Sapporo Station",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "Train 36 min",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "36 min",
+     "why": "36 minutes to the airport on a reserved seat, with the whole family sitting down.",
+     "tip": "Kids: reserve u-seats. The one-way ticket is far cheaper than a day pass for a single ride.",
+     "hours": "Every 30 min, roughly 06:30-22:30",
+     "flags": [
+      "Reserve u-seats",
+      "Adult ~¥720 one way, child half"
+     ]
+    },
+    {
+     "id": "d8-royce",
+     "time": "13:00",
+     "name": "ROYCE' and Press Butter Sand, Domestic Terminal",
+     "jp": "ロイズ プレスバターサンド",
+     "photos": [
+      "ROYCE chocolate",
+      "Press Butter Sand",
+      "Hokkaido milk cookies"
+     ],
+     "maps": "New Chitose Airport domestic terminal shops",
+     "cats": [
+      "shopping"
+     ],
+     "drive": "Walk 5 min",
+     "kid": 4,
+     "tabelog": null,
+     "tier": "¥",
+     "duration": "30 min",
+     "why": "The souvenir run - Hokkaido milk cookies and the butter sand everyone actually wants.",
+     "tip": "Buy it after the security check in the domestic terminal. Keep the receipt - customs asks about unopened food.",
+     "hours": "Duty free shops roughly 08:00-21:00",
+     "flags": [
+      "Buy after security - keep the receipt for customs"
+     ]
+    },
+    {
+     "id": "d8-flight",
+     "time": "16:15",
+     "name": "EVA Air BR115 CTS to HKG",
+     "jp": "BR115",
+     "photos": [
+      "New Chitose Airport exterior",
+      "EVA Air airplane",
+      "airport departure board Japan"
+     ],
+     "maps": "New Chitose Airport International Terminal",
+     "cats": [
+      "logistics"
+     ],
+     "drive": "Shuttle 10 min",
+     "kid": 3,
+     "tabelog": null,
+     "tier": "¥¥¥",
+     "duration": "5h 50m",
+     "why": "16:15 departure, and you need to be at the international terminal by 13:30 - 2h45m early, deliberately.",
+     "tip": "Kids: the domestic-to-international terminal move takes a shuttle and 10 minutes. Budget it, do not assume it is a walk.",
+     "hours": "Depart 16:15 / arrive HKG ~21:05",
+     "flags": [
+      "Be at international terminal by 13:30 - 2h45m buffer"
+     ]
+    }
+   ]
+  }
+ ]
+}
