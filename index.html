@@ -7,7 +7,23 @@
 <meta name="theme-color" content="#12100e" />
 <meta name="description" content="Family itinerary for Taipei and Hokkaido, 27 March - 4 April 2027. 9 days, 5 people, 3 ski days, 3 onsens." />
 <link rel="manifest" href="manifest.webmanifest" />
-<link rel="apple-touch-icon" href="icons/icon-192.png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Taipei &amp; Hokkaido" />
+<meta property="og:description" content="Nine days, five people, two islands. Day-by-day itinerary with verified hours, real photos, budget and pre-trip checklist - works with no signal." />
+<meta property="og:image" content="media/og-card.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Taipei &amp; Hokkaido" />
+<meta name="twitter:image" content="media/og-card.png" />
+<link rel="apple-touch-startup-image" href="media/splash.png" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f3ee" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0f14" />
+
 <link rel="icon" href="icons/icon-192.png" type="image/png" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-title" content="HK Trip" />
@@ -156,6 +172,105 @@ a{color:var(--accent);text-decoration:none}
   background:var(--card);color:var(--ink);display:inline-flex;align-items:center;gap:5px}
 .act.maps{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .act:active{transform:translateY(1px)}
+
+
+/* ---------- iOS-native behaviours ---------- */
+
+/* ---------- trailer player ---------- */
+.veil{position:fixed;inset:0;background:rgba(6,8,12,.72);backdrop-filter:blur(8px);z-index:80;
+  display:flex;align-items:center;justify-content:center;padding:20px}
+.veil[hidden]{display:none}
+.trailer{position:relative;width:min(420px,92vw);background:#0b0d12;border-radius:18px;padding:14px;
+  box-shadow:0 30px 80px -20px rgba(0,0,0,.85)}
+.trailer video{width:100%;border-radius:12px;display:block;background:#000}
+.trailer .xbtn{position:absolute;top:-12px;right:-12px;width:34px;height:34px;border-radius:50%;
+  border:none;background:#f2efe9;color:#12100e;font-size:15px;cursor:pointer;box-shadow:0 6px 18px -4px rgba(0,0,0,.6)}
+.tcap{text-align:center;font-size:12px;color:#9aa3ae;margin-top:10px;letter-spacing:.4px}
+.hero-play{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:9px 16px;
+  border:1px solid rgba(255,122,82,.55);border-radius:999px;background:rgba(255,122,82,.12);
+  color:#ffb28a;font-size:12.5px;font-weight:600;letter-spacing:.4px;cursor:pointer;
+  -webkit-tap-highlight-color:transparent}
+.hero-play:active{transform:scale(.95)}
+
+
+/* paid hero photo band behind the masthead */
+.mast{position:relative;overflow:hidden}
+.mast::before{content:'';position:absolute;inset:0;
+  background:url('media/hero-banner.png') center 30%/cover no-repeat;
+  opacity:.30;filter:saturate(.9)}
+.mast::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(13,16,22,.35) 0%,rgba(13,16,22,.72) 55%,var(--paper) 100%)}
+.mast .wrap{position:relative;z-index:2}
+@media (prefers-color-scheme: dark){
+  .mast::before{opacity:.22}
+  .mast::after{background:linear-gradient(180deg,rgba(10,12,17,.5) 0%,rgba(10,12,17,.8) 55%,#0d0f14 100%)}
+}
+
+/* notch + home indicator clearance */
+:root{--safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+  --safe-l:env(safe-area-inset-left,0px);--safe-r:env(safe-area-inset-right,0px)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{overscroll-behavior-y:none;padding-left:var(--safe-l);padding-right:var(--safe-r)}
+.mast{padding-top:calc(34px + var(--safe-t))}
+.bar{padding-top:calc(10px + var(--safe-t))}
+.dock{bottom:calc(16px + var(--safe-b))}
+.install{bottom:calc(76px + var(--safe-b))}
+.wrap{padding-bottom:calc(120px + var(--safe-b))}
+/* no blue tap flash, no accidental text selection on a control */
+button,.pill,.daytab,.act{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+/* pressed state that feels like iOS */
+.pill,.daytab,.act,.dockbtn{transition:transform .12s ease,opacity .12s ease,background .16s ease}
+.pill:active,.daytab:active,.act:active,.dockbtn:active{transform:scale(.94);opacity:.82}
+/* dark mode - a proper inversion, not just a filter */
+@media (prefers-color-scheme: dark){
+  :root{--paper:#0d0f14;--card:#161a22;--ink:#f2efe9;--muted:#9aa3ae;--line:#252b36;
+    --accent:#ff7a52;--accent-soft:#3a1f18;--gold:#e0b44a}
+  .mast{background:#0a0c11}
+  .tag{background:#1b2029;color:var(--muted)}
+  .bd{background:#1b2029;color:var(--muted)}
+  .bd.drive{background:#16281d;color:#79b98f}
+  .bd.kid{background:#16222f;color:#7fa8d6}
+  .bd.tab{background:#2a1c14;color:#d99b6a}
+  .bd.hrs{background:#211a2b;color:#a98fd0}
+  .bd.tier{background:#241f12;color:#d9b45c}
+  .bd.warn{background:#2e1a14;color:#ff8a63}
+  .fl{background:#2e1a14;color:#ff8a63}
+  .tip{background:#151922;border-left-color:var(--gold);color:#b9c0c9}
+  .tip b{color:var(--ink)}
+  .daynote{color:var(--muted);border-left-color:var(--accent)}
+  .stat{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
+  .stat span{color:#8b939e}
+  .win{background:rgba(255,255,255,.04);border-left-color:var(--gold)}
+  .win .x{color:#8b939e}
+  .win .d{color:var(--gold)}
+  .tips li{color:#8b939e}
+  .tips b{color:var(--paper)}
+  .ck .bx{border-color:#3a4250}
+  .pbar{background:#1b2029}
+  .cbox .cd,.cbox .cl{color:var(--muted)}
+  .cbox .cs{color:#7fa8d6}
+  .ck .ct{color:var(--ink)}
+  .ck .cd{color:var(--muted)}
+  .cathead{color:var(--accent);border-top-color:var(--accent-soft)}
+  .bnote{color:var(--muted)}
+  .totalbox{background:#12161d}
+  .panel{background:#0d0f14}
+  .grab{background:#2a313d}
+  .xbtn{background:#1b2029;color:var(--muted)}
+  .cbtn{background:var(--card)}
+  .cbtn.on{background:#f2efe9;color:#0d0f14;border-color:#f2efe9}
+  .install{background:#12161d}
+  .install .ix{background:rgba(255,255,255,.1)}
+  .step{background:var(--card)}
+}
+/* respect the iOS Reduce Motion setting */
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}
+  .photo:hover img{transform:none}
+}
+/* the share sheet button */
+.share{background:#0f7b4f;color:#fff}
 
 /* ---------- now / next surface ---------- */
 .nowcard{background:linear-gradient(160deg,#1d1a16,#2a211a);color:var(--paper);
@@ -316,6 +431,7 @@ a{color:var(--accent);text-decoration:none}
     <div class="kicker">Family Itinerary · 27 March – 4 April 2027</div>
     <h1>Taipei &amp; <em>Hokkaido</em></h1>
     <p class="sub" id="m-sub">One Saturday, two islands, five people</p>
+    <button class="hero-play" id="hero-play">▶&nbsp; 34-second trip trailer</button>
     <div class="familyline"><b>2 adults + 3 kids</b> · aged 11, 8 and 7 · all times local</div>
     <div class="stats" id="m-stats"></div>
     <div class="windows" id="m-windows"></div>
@@ -338,6 +454,7 @@ a{color:var(--accent);text-decoration:none}
 
 
 <div class="dock">
+  <button class="dockbtn" id="share-trip">↗ Share</button>
   <button class="dockbtn" id="open-budget">💴 Budget</button>
   <button class="dockbtn alt" id="open-check">✅ Checklist<span class="badge" id="ck-badge">0</span></button>
 </div>
@@ -488,6 +605,7 @@ function card(item, prev){
       <div class="acts">
         <a class="act maps" href="${mapsLink(item.maps)}" target="_blank" rel="noopener">📍 Map</a>
         ${prev ? `<a class="act" href="${dirLink(prev, item.maps)}" target="_blank" rel="noopener">🚗 Drive here</a>` : ''}
+        <button class="act share" data-share="${esc(item.id)}">↗ Share</button>
       </div>
     </div>
   </article>`;
@@ -528,6 +646,21 @@ function renderMain(){
   }
   if (!days.length) html = `<div class="empty"><p class="big">No day selected.</p></div>`;
   main.innerHTML = html;
+  // share buttons: hand a single stop to the family, not a screenshot
+  main.querySelectorAll('[data-share]').forEach(function(b){
+    b.onclick = function(){
+      const it = findItem(b.dataset.share);
+      if (it) shareStop(it);
+    };
+  });
+}
+function findItem(id){
+  for (const d of DATA.days){
+    for (const it of d['items']){
+      if (it.id === id){ it._day = d; return it; }
+    }
+  }
+  return null;
 }
 
 /* ---------------- budget ---------------- */
@@ -585,6 +718,7 @@ function renderCheck(){
 function openSheet(id){ document.getElementById(id).classList.add('open'); document.body.style.overflow='hidden'; }
 function closeSheet(id){ document.getElementById(id).classList.remove('open'); document.body.style.overflow=''; }
 document.getElementById('open-budget').onclick = ()=>openSheet('budget-sheet');
+document.getElementById('share-trip').onclick = shareTrip;
 document.getElementById('open-check').onclick = ()=>openSheet('check-sheet');
 document.querySelectorAll('[data-close]').forEach(e=>e.onclick = ()=>{
   const s = e.closest('.sheet'); s.classList.remove('open'); document.body.style.overflow='';
@@ -723,6 +857,60 @@ function installPrompt(){
   };
 }
 
+
+/* ---------------- native share sheet ---------------- */
+const SHARE_URL = location.origin + location.pathname;
+async function shareTrip(){
+  const data = { title: 'Taipei & Hokkaido · 27 Mar - 4 Apr 2027',
+    text: 'Our Japan trip - day by day, with hours, budget and the checklist. Works with no signal.',
+    url: SHARE_URL };
+  try {
+    if (navigator.share) { await navigator.share(data); return; }
+    await copyFallback(data);
+  } catch(e){ if (e && e.name !== 'AbortError') await copyFallback(data); }
+}
+async function shareStop(item){
+  const when = (item._day ? item._day.n + ' ' +item._day.date + ' · ' : '') + item.time;
+  const data = { title: when + ' ' + item.name,
+    text: when + ' - ' + item.name + ' | ' + item.hours + '\n\n' + item.why + '\n\n' + item.tip,
+    url: SHARE_URL + '#card-' + item.id };
+  try {
+    if (navigator.share) { await navigator.share(data); return; }
+    await copyFallback(data);
+  } catch(e){ if (e && e.name !== 'AbortError') await copyFallback(data); }
+}
+async function copyFallback(data){
+  const text = data.title + '\n' + data.text + '\n' + data.url;
+  try { await navigator.clipboard.writeText(text); toast('Copied - paste into WhatsApp'); }
+  catch(e){ toast('Share link: ' + data.url); }
+}
+function toast(msg){
+  let t = document.getElementById('toast');
+  if (!t){ t = document.createElement('div'); t.id='toast'; document.body.appendChild(t); }
+  t.textContent = msg;
+  t.style.cssText = 'position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);'
+    + 'background:#141210;color:#f6f3ee;padding:11px 18px;border-radius:999px;font-size:13px;font-weight:600;'
+    + 'z-index:90;box-shadow:0 10px 30px -8px rgba(0,0,0,.5);opacity:0;transition:opacity .2s;pointer-events:none';
+  requestAnimationFrame(function(){ t.style.opacity='1'; });
+  clearTimeout(t._t);
+  t._t = setTimeout(function(){ t.style.opacity='0'; }, 2600);
+}
+
+
+/* ---------------- trailer player ---------------- */
+(function(){
+  const veil = document.getElementById('trailer-veil');
+  const vid = document.getElementById('trailer-video');
+  if (!veil) return;
+  const open = ()=>{ veil.hidden = false; vid.play().catch(()=>{}); };
+  const close = ()=>{ vid.pause(); vid.currentTime = 0; veil.hidden = true; };
+  const btn = document.getElementById('hero-play');
+  if (btn) btn.onclick = open;
+  document.getElementById('trailer-close').onclick = close;
+  veil.onclick = (e)=>{ if (e.target === veil) close(); };
+  document.addEventListener('keydown', (e)=>{ if (e.key === 'Escape' && !veil.hidden) close(); });
+})();
+
 /* ---------------- boot ---------------- */
 async function boot(){
   // venues.json already carries trip + budget + checklist + days.
@@ -753,5 +941,17 @@ boot().catch(err=>{
     '</p><p>Pull down to retry, or open venues.json directly.</p></div>';
 });
 </script>
+
+<div class="veil" id="trailer-veil">
+  <div class="trailer">
+    <button class="xbtn" id="trailer-close" aria-label="Close">✕</button>
+    <video id="trailer-video" playsinline controls preload="none"
+      poster="media/og-card.png" aria-label="Trip trailer">
+      <source src="media/teaser-34s.mp4" type="video/mp4">
+    </video>
+    <div class="tcap">34 seconds of the trip · tap to play</div>
+  </div>
+</div>
+
 </body>
 </html>
