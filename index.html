@@ -674,7 +674,9 @@ function renderBudget(){
   const b = DATA.budget, cur = state.cur;
   const rate = b.rate;
   const val = l => cur === 'hkd' ? l.hkd : l.jpy;
-  const alt  = l => cur === 'hkd' ? '¥'+Math.round(l.jpy).toLocaleString() : 'HK$'+Math.round(l.hkd).toLocaleString();
+  // alt() must return a NUMBER, not a string: the old version returned '¥2,600',
+  // so alt(l)*qty was NaN and the alternate-currency column never rendered for any line.
+  const alt  = l => cur === 'hkd' ? l.jpy : l.hkd;
   const total = b.lines.reduce((s,l)=>s + (cur==='hkd' ? l.hkd*l.qty : l.jpy*l.qty), 0);
   const per = total/5;
   document.getElementById('b-lede').textContent = b.note;
