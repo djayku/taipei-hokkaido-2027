@@ -511,12 +511,13 @@ document.querySelectorAll('[data-cur]').forEach(b=>b.onclick=()=>{
 
 /* ---------------- boot ---------------- */
 async function boot(){
-  const [d, meta, ph] = await Promise.all([
+  // venues.json already carries trip + budget + checklist + days.
+  // photos.json is optional - the app degrades to typographic placeholders.
+  const [d, ph] = await Promise.all([
     fetch('venues.json').then(r=>r.json()),
-    fetch('parts/meta.json').then(r=>r.json()),
     fetch('parts/photos.json').then(r=>r.json()).catch(()=>({})),
   ]);
-  DATA = Object.assign({}, meta, d);
+  DATA = d;
   // photos.json maps query -> one verified candidate (or a list of them)
   for (const [q, v] of Object.entries(ph)){
     if (!v) continue;
@@ -525,7 +526,12 @@ async function boot(){
   }
   renderMast(); renderTabs(); renderPills(); renderMain(); renderBudget(); renderCheck();
 }
-boot();
+boot().catch(err=>{
+  document.getElementById('main').innerHTML =
+    '<div class="empty"><p class="big">Could not load the itinerary data.</p><p>'+
+    (err && err.message ? err.message : 'Unknown error')+
+    '</p><p>Pull down to retry, or open venues.json directly.</p></div>';
+});
 </script>
 </body>
 </html>
