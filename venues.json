@@ -61,7 +61,9 @@
    "Japan switches to summer time on 28 March 2027, the morning after the Taipei layover.",
    "March in Hokkaido is still winter. The snow is deep, the light is low, and the onsens are at their best.",
    "Verified correction: Otaru Masazushi, Kumagera and Ohiso's main store are all closed on Wednesdays - and 31 March 2027 is a Wednesday. Every one of those days already has a backup dinner.",
-   "Furano's Genghis Khan is called Bonzoku, and its ramen shop is Shina Tora (支那虎), not Torasoba - both are mapped under their real names."
+   "Furano's Genghis Khan is called Bonzoku, and its ramen shop is Shina Tora (支那虎), not Torasoba - both are mapped under their real names.",
+   "The Sapporo Beer Garden's OUTDOOR area is a summer-only operation (Jun-Oct). The Genghis Khan Hall next door is indoors and open year round - that is the one for a late-March evening.",
+   "Biei Shirogane Onsen Hotel Park Hills has closed for maintenance in late March every year since 2023. The 2027 date is not published yet - check it before you commit to Day 4."
   ]
  },
  "budget": {
@@ -165,9 +167,9 @@
     "cat": "Onsen",
     "item": "Onsen 2 - Shirogane Onsen Hotel Park Hills (day use)",
     "qty": 5,
-    "jpy": 760,
-    "hkd": 39,
-    "note": "¥1,000 adult x2, ¥600 child x3 - or ¥800/¥500 on the discount rate."
+    "jpy": 1140,
+    "hkd": 58,
+    "note": "¥1,530 adult x2, ¥880 child x3 - the official base day-use rate. Discount plans are ¥800/¥500."
    },
    {
     "cat": "Onsen",
@@ -860,9 +862,13 @@
      "tier": "¥",
      "duration": "30 min",
      "why": "The blue glass and the warabi mochi - Otaru's two most famous exports, in one shop.",
-     "tip": "Kids: the warabi mochi tasting is free and they will try every sample.",
-     "hours": "09:00-18:00",
-     "flags": []
+     "tip": "Kids: the glass is the draw, not the food - the warabi mochi counter only opens Thu-Sat-Sun, so on this Monday let them watch the blowers and eat somewhere else.",
+     "hours": "Sangokan building 9:00-18:00; Terrace 10:00-17:30; Kitaichi Hall cafe 9:00-17:30 (L.O. 16:30)",
+     "flags": [
+      "FOOD MENU ONLY THU, SAT AND SUN - the warabi mochi tasting is NOT available on a Monday, and 29 March is a Monday",
+      "Glass-making workshops run on limited dates only - reserve ahead",
+      "Opening time is ambiguous between 8:45 and 10:00 on the official site - confirm for 2027"
+     ]
     },
     {
      "id": "d2-musicbox",
@@ -910,8 +916,11 @@
      "duration": "25 min",
      "why": "The double-fromage pudding that built LeTAO's reputation - the original, in Otaru.",
      "tip": "Kids: a pudding each, eaten on the spot. Cheaper than any gift shop version.",
-     "hours": "09:00-18:00",
-     "flags": []
+     "hours": "Shop 9:00-18:00; cafe 10:00-18:00 (L.O. 17:30)",
+     "flags": [
+      "The 2F cafe is one-order only - no same-day or weekend bookings, phone the store for seats",
+      "Hours can shorten in peak seasons - check the seasonal notice"
+     ]
     },
     {
      "id": "d2-drive",
@@ -1031,7 +1040,7 @@
     },
     {
      "id": "d3-ningle",
-     "time": "10:00",
+     "time": "12:00",
      "name": "Ningle Terrace artisan cabins",
      "jp": "ニングルテラス",
      "photos": [
@@ -1047,15 +1056,19 @@
      "kid": 4,
      "tabelog": null,
      "tier": "¥",
-     "duration": "2h",
+     "duration": "1h 45m",
      "why": "Log cabins in a birch forest, each one a different maker - wool, leather, wood, glass.",
-     "tip": "Wife: this is your day while the kids ski. Take the shuttle, browse slowly, and buy nothing you cannot carry.",
-     "hours": "10:00-17:00 typically, seasonal",
-     "flags": []
+     "tip": "Wife: this is your day while the kids ski. Browse slowly, and buy nothing you cannot carry - the shops close at different times.",
+     "hours": "Winter 12:00-20:45 (27-31 Mar is still winter hours; summer 11:00-19:45 from 1 Apr)",
+     "flags": [
+      "Opens 12:00 in winter - a 10:00 start was impossible",
+      "Re-check the Prince Hotel notice before 1 April - the 2027 season switch is unpublished",
+      "The 15 artisan shops keep their own irregular closing days"
+     ]
     },
     {
      "id": "d3-cheese",
-     "time": "11:30",
+     "time": "13:45",
      "name": "Furano Cheese Factory",
      "jp": "富良野チーズ工房",
      "photos": [
@@ -1074,13 +1087,17 @@
      "tier": "¥",
      "duration": "1h",
      "why": "A butter and ice cream workshop - the kids make something and eat it, which is a good afternoon whatever the weather.",
-     "tip": "Wife: pair it with Ningle Terrace - both are on the same side of the valley.",
-     "hours": "10:00-17:00",
-     "flags": []
+     "tip": "Kids: the butter and cheese workshop is the one to promise - do not promise ice cream, the gelato menu is suspended until April.",
+     "hours": "Apr 1-Oct 31: 9:00-17:00. Nov 1-Mar 31: 9:00-16:00. Pizza workshop 10:30-16:00",
+     "flags": [
+      "March closing time is 16:00 - hours extend to 17:00 only from 1 April",
+      "Gelato and the ice-milk workshop are suspended over winter - confirm which hands-on workshops are running",
+      "Free admission and free parking (120 cars)"
+     ]
     },
     {
      "id": "d3-onsen",
-     "time": "13:00",
+     "time": "16:00",
      "name": "Onsen 1 - Shisai-no-Yu, Shin Furano Prince Hotel",
      "jp": "紫彩の湯 新富良野プリンスホテル",
      "photos": [
@@ -1099,23 +1116,24 @@
      "duration": "2h 30m",
      "why": "Three different baths, one hotel, and it is where the Seibu Prince lift tickets connect.",
      "tip": "Kids: the open-air bath in the middle of the day is empty and glorious. Tubs are small - a 7-year-old goes in with a parent.",
-     "hours": "Day use - adult ¥1,540 / child ¥770",
+     "hours": "Day use 13:00-23:30 (last entry 23:30) - adult ¥1,540 / child ¥770",
      "flags": [
       "Day use",
-      "Adult ¥1,540 / child ¥770 (official day-use rate)"
+      "Adult ¥1,540 / child ¥770 (official day-use rate)",
+      "Bathing tax is included in the fee; the accommodation tax does not apply to day use"
      ]
     },
     {
      "id": "d3-doxon",
      "time": "19:00",
-     "name": "Furano Yuiga Doxon",
-     "jp": "富良野遊戯洞玄",
+     "name": "Yuiga Dokuson",
+     "jp": "唯我独尊",
      "photos": [
       "log cabin restaurant Hokkaido",
       "Hokkaido sausage",
       "curry rice bowl Japan"
      ],
-     "maps": "Furano Yuiga Doxon",
+     "maps": "唯我独尊 富良野",
      "cats": [
       "food"
      ],
@@ -1124,10 +1142,14 @@
      "tabelog": null,
      "tier": "¥¥",
      "duration": "90 min",
-     "why": "A log cabin with log-cabin curry and sausages - the most Hokkaido dinner you will eat all week.",
-     "tip": "Kids: the sausage plate is the order. The cabin is warm, wooden and dark - it feels like a proper winter evening.",
-     "hours": "Evenings from 17:00-21:00 typical",
-     "flags": []
+     "why": "The only curry-and-sausage house in Furano - the frankfurt is made in-house, which is the whole point.",
+     "tip": "Kids: the sausage plate is the order. It is a two-storey house by the bus terminal, not a timber cabin - and it is closed on Mondays.",
+     "hours": "11:00-21:00 (Furano Tourism Association lists Tue-Fri 11:00-15:30 and 17:00-21:00; Sat/Sun/holidays 11:00-21:00). Confirm by phone",
+     "flags": [
+      "Closed Mondays",
+      "Split weekday service - the two sources disagree, so phone before a lunch visit",
+      "NOT a log cabin - the log-house curry place with the drama soundtrack is a different restaurant"
+     ]
     }
    ]
   },
@@ -1211,13 +1233,13 @@
      "tier": "¥",
      "duration": "3h",
      "why": "Day use from 11:00 to 21:00, with a snowy mountain gorge rotenburo above the valley floor.",
-     "tip": "Kids: the outdoor bath in the gorge is the best of the three onsens - go at dusk when the snow is falling.",
-     "hours": "Day use 11:00-21:00 - adult ¥1,000 / child ¥600 (¥800 / ¥500 on the discount rate)",
+     "tip": "Kids: the outdoor bath in the gorge is the best of the three onsens - go at dusk when the snow is falling. If the hotel is closed for maintenance, Biei has smaller day-use onsens in the village - ask the car hire desk.",
+     "hours": "Day use 11:00-21:00 - adult ¥1,530 / child ¥880 (discount plans ¥800 / ¥500). Meal + bath package ¥1,970 / ¥1,540",
      "flags": [
-      "Day use",
-      "Adult ¥1,000 / child ¥600 official",
-      "Weekday discount ¥800 / ¥500",
-      "Towels: face ¥220, bath towel ¥330"
+      "CLOSURE RISK - the hotel has closed for maintenance in late March / early April EVERY YEAR since 2023 (2026: 5 Apr, 2025: 11 Mar, 2024: 20 Mar, 2023: 31 Mar). The 2027 date is not published and could fall inside 27 Mar - 4 Apr. CHECK THIS FIRST",
+      "Free tatami rest room 11:00-17:00",
+      "Towels: face ¥220, bath towel loan ¥330",
+      "Optional free shuttle covers a 120 km radius"
      ]
     },
     {
@@ -1263,16 +1285,17 @@
      ],
      "drive": "Drive 40 min back",
      "kid": 4,
-     "tabelog": 3.45,
+     "tabelog": 3.46,
      "tier": "¥¥",
      "duration": "90 min",
      "why": "Shabu-shabu at the back of the house - the hotpot is genuinely fun for children to assemble at the table.",
      "tip": "Kids: they cook their own slices in the broth. The single best meal to let them run. Note the Furano branch is 千成 - the せんなり in Kita 24-jo is a different restaurant in Sapporo.",
-     "hours": "Dinner only 17:00-22:00. Irregular closure - always reserve",
+     "hours": "Dinner only 17:00-23:00 (L.O. 22:30). Closed Sundays",
      "flags": [
       "Kumagera closed Wednesdays - this is the alternative",
       "Dinner only - no lunch service",
-      "Irregular closing days - call ahead"
+      "Closed Sundays",
+      "Take the earliest seating - reservations recommended"
      ]
     }
    ]
@@ -1358,15 +1381,16 @@
      ],
      "drive": "Taxi 8 min",
      "kid": 4,
-     "tabelog": 3.5,
+     "tabelog": 3.49,
      "tier": "¥",
      "duration": "60 min",
      "why": "Torasoba is a Hokkaido dish - thick, flat noodles in a soy-miso broth that is properly rich. This is the city's one 支那そば house.",
      "tip": "Kids: order the smaller bowls. The 7-year-old will not finish a large one and will not admit it.",
-     "hours": "11:00-20:30, closed Mondays",
+     "hours": "11:00-20:00, split service 11:00-14:30 and 17:00-20:00",
      "flags": [
       "Closed Mondays - open on 1 April (Thu)",
-      "Afternoon break 14:30-17:00 - go at lunch or after 17:00"
+      "Afternoon break 14:30-17:00 - go at lunch or after 17:00",
+      "Service can end early when the soup runs out"
      ]
     },
     {
@@ -1385,13 +1409,17 @@
      ],
      "drive": "Taxi 8 min",
      "kid": 4,
-     "tabelog": 3.52,
+     "tabelog": 3.38,
      "tier": "¥¥",
      "duration": "75 min",
      "why": "The cheap, brilliant fallback - lamb on a grill in a room that smells of charcoal.",
      "tip": "Kids: grilled lamb, rice, and a shabu-shabu pot if they are cautious. No translation needed.",
      "hours": "17:00-21:00, entry until 19:30, food L.O. 20:00, drinks L.O. 20:30",
-     "flags": []
+     "flags": [
+      "Basically reservation-based - book ahead",
+      "Closed Wednesdays per the tourism association",
+      "Entry until 19:30, food L.O. 20:00, drinks L.O. 20:30"
+     ]
     }
    ]
   },
@@ -1520,16 +1548,16 @@
      ],
      "drive": "Walk 8 min",
      "kid": 4,
-     "tabelog": 3.68,
+     "tabelog": 3.6,
      "tier": "¥",
      "duration": "60 min",
      "why": "Sapporo's soup curry is a category of its own, and 3.68 on Tabelog is the highest rating of anything on this trip.",
      "tip": "Go at 17:30 - it is the dinner hour and the queue is the price of admission. The 7-year-old will love the thick soup.",
-     "hours": "Lunch 11:30-15:30 (L.O. 15:00) / Dinner 17:00-21:00 (L.O. 20:30). Irregular closure",
+     "hours": "Lunch 11:30-15:30 (L.O. 15:00) / Dinner 17:00-21:00 (L.O. 20:30). Ends when the soup runs out",
      "flags": [
       "Arrive 17:30 - it is the peak and it sells out",
-      "Closes when the soup runs out - often before 21:00",
-      "Irregular closing days"
+      "Relocated in Oct 2025 to 南3条東2丁目6-1 プレサント南3東2 B1F",
+      "Lunch 11:30-15:30 is the easier option for a family with hungry children"
      ]
     }
    ]
@@ -1592,8 +1620,11 @@
      "duration": "90 min",
      "why": "Sapporo's old market - crab, kaisendon, and the two stalls below that are worth the queue.",
      "tip": "Kids: the crab leg is the expensive one - buy one and split it four ways. Ohiso for the kaisendon, Donburi Chaya for the rest.",
-     "hours": "Stores typically 09:00-18:00, best 10:00-16:00",
-     "flags": []
+     "hours": "07:00-17:00 (年中無休 - no closure; individual stalls set their own hours)",
+     "flags": [
+      "TWO adjacent markets - Donburi Chaya is in the NEW 新二条市場, Ohiso's main store is in the old one",
+      "Most food stalls open in the morning and several close by mid-afternoon"
+     ]
     },
     {
      "id": "d7-ohiso",
@@ -1643,8 +1674,11 @@
      "duration": "30 min",
      "why": "Grilled crab and a donburi - the cooked end of the market, which is what most kids actually want.",
      "tip": "Kids: this is the one they will finish. Crab and rice, no knife needed.",
-     "hours": "Market hours, typically 09:00-17:00",
-     "flags": []
+     "hours": "Winter (Nov 1-Apr 30): 8:00-17:30 (L.O. 17:00). Summer: 7:30-17:00",
+     "flags": [
+      "In the NEW 新二条市場, 南三条東1-7 - not the old market",
+      "No reservations accepted"
+     ]
     },
     {
      "id": "d7-tanukikoji",
@@ -1706,7 +1740,7 @@
       "Japanese barbecue beef",
       "private booth restaurant Japan"
      ],
-     "maps": "Yakiniku Tokuju Sapporo",
+     "maps": "炭や徳久 札幌駅前店",
      "cats": [
       "food"
      ],
@@ -1717,9 +1751,11 @@
      "duration": "2h",
      "why": "The farewell yakiniku - quality beef, and a private booth so five people can eat without shouting.",
      "tip": "Kids: the kids' menu is real yakiniku, not fried rice. Reserve the booth.",
-     "hours": "11:30-23:00",
+     "hours": "Sapporo-Ekimae branch (near the station): 11:00-23:00 (L.O. 22:30), lunch menu 11:00-16:00. Minami-2jo branch: 17:00-23:00, dinner only",
      "flags": [
-      "Reserve a private booth"
+      "TWO branches - the station one opens 11:00, the Minami-2jo one is dinner-only from 17:00. Check which building before navigating",
+      "Call 12:00-16:00 to book - they cannot answer the phone 17:00-20:00",
+      "Private booths are a group-level arrangement - confirm with the booking"
      ]
     },
     {
@@ -1742,9 +1778,13 @@
      "tier": "¥¥",
      "duration": "1h 45m",
      "why": "The open-air beer hall in Susukino - lamb and grilled skewers under the tent.",
-     "tip": "Wife: this one needs a taxi home. Two beers and a 20-minute walk in the cold is a bad idea.",
-     "hours": "11:30-21:00",
-     "flags": []
+     "tip": "Wife: the hall is indoors, so the cold is not a problem - but do not walk out to the outdoor beer garden expecting it to be open. Take a taxi home anyway; two beers and a 20-minute walk in the cold is a bad idea.",
+     "hours": "11:30-21:00 (L.O. 20:40). Closed Dec 31 only",
+     "flags": [
+      "THE OUTDOOR BEER GARDEN IS SUMMER ONLY (2026 ran 12 Jun - 12 Oct) - it will NOT be running in late March",
+      "The Genghis Khan HALL is indoors and open year-round - that is the one you want",
+      "Lilac next door is temporarily closed for renovation"
+     ]
     }
    ]
   },
@@ -1805,10 +1845,11 @@
      "tier": "¥",
      "duration": "30 min",
      "why": "The souvenir run - Hokkaido milk cookies and the butter sand everyone actually wants.",
-     "tip": "Buy it after the security check in the domestic terminal. Keep the receipt - customs asks about unopened food.",
-     "hours": "Duty free shops roughly 08:00-21:00",
+     "tip": "Buy it early in the trip, not on departure day - the Press Butter Sand counter is a POPUP store and could be withdrawn or relocated. It sits in the departure lobby, so it is reachable before security.",
+     "hours": "8:00-19:30",
      "flags": [
-      "Buy after security - keep the receipt for customs"
+      "2F of the DOMESTIC terminal building",
+      "The soft-serve machine is washed daily and may be unavailable after 15:00"
      ]
     },
     {
