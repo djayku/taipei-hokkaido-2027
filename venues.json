@@ -242,6 +242,30 @@
     "jpy": 2800,
     "hkd": 145,
     "note": "5 pocket wifi units if the kids each carry one, or 2 shared units."
+   },
+   {
+    "cat": "Lounge",
+    "item": "New Chitose Airport Onsen - adults",
+    "hkd": 0,
+    "jpy": 2600,
+    "qty": 2,
+    "note": "JPY 2,600 each, both adults"
+   },
+   {
+    "cat": "Lounge",
+    "item": "New Chitose Airport Onsen - children",
+    "hkd": 0,
+    "jpy": 1300,
+    "qty": 3,
+    "note": "JPY 1,300 each, ages 7+"
+   },
+   {
+    "cat": "Lounge",
+    "item": "Plaza Premium Lounge walk-up fallback",
+    "hkd": 310,
+    "jpy": 6100,
+    "qty": 2,
+    "note": "about NT$1,350 for 2h if the card does not open the door"
    }
   ]
  },
@@ -392,6 +416,50 @@
      "detail": "If you take a pocket wifi, it is picked up and returned in Japan, not Hong Kong. The return deadline is printed on the box."
     }
    ]
+  },
+  {
+   "group": "Cards and airport lounges",
+   "items": [
+    {
+     "id": "c-amex",
+     "text": "Your Amex Platinum card, in your name, in your hand luggage",
+     "done": false,
+     "critical": true,
+     "detail": "Every lounge on this trip checks the name on the card against the name on the boarding pass, and the Centurion Lounge at HKG also wants a boarding pass with a seat assignment for each guest. Do not put it in checked baggage - that is exactly where it ends up."
+    },
+    {
+     "id": "c-prioritypass",
+     "text": "Enrol in Priority Pass before you fly",
+     "done": false,
+     "critical": true,
+     "detail": "Your Platinum Card includes one complimentary Priority Pass membership, but you have to enrol in advance and wait for the membership card in the post. It opens the Plaza Premium lounges at Taoyuan and Cafe Sky Library at New Chitose, and it is the fallback if the Centurion Lounge at HKG is full."
+    },
+    {
+     "id": "c-sameflight",
+     "text": "Everyone on the same flight number - lounge guest rules",
+     "done": false,
+     "critical": true,
+     "detail": "Since 8 July 2026 Amex will not admit a lounge guest who is ticketed on a different flight, even if you paid for them. Keep all five of you on one booking and one PNR. It also caps entry at 3 hours before departure, or 5 hours if you are connecting."
+    },
+    {
+     "id": "c-plaza-check",
+     "text": "Check which Plaza Premium zone is open at Taoyuan in March 2027",
+     "done": false,
+     "detail": "Zone D closed for renovation from 3 March to 30 April 2026 and Zone C from 1 May to 30 June 2026, with one lounge in each terminal shut in rotation. If your 22-hour layover lands in another closure window, you will arrive to a locked door and need the walk-up alternative at about NT$1,350."
+    },
+    {
+     "id": "c-evastatus",
+     "text": "EVA Air lounge access for the Royal Lounge at New Chitose",
+     "done": false,
+     "detail": "The Royal Lounge on level 4 of the international terminal is EVA's contract lounge and needs EVA business class, Royal Laurel, an EVA Air Platinum card, or Star Alliance Gold. The Amex EVA Air Platinum card gets you the check-in counter treatment at Taoyuan. If none of that applies, the paid alternative is the Super Lounge in the domestic terminal at JPY 1,500."
+    },
+    {
+     "id": "c-tattoo",
+     "text": "Check for tattoos before the airport onsen",
+     "done": false,
+     "detail": "The New Chitose Airport Onsen refuses entry outright to anyone with a tattoo or a sticker that resembles one, and children in diapers cannot use the large baths. The baths are also split by gender from age 7, so the 7 year old goes with a parent."
+    }
+   ]
   }
  ],
  "days": [
@@ -405,6 +473,61 @@
    "title": "Landing, 22h layover, Ningxia night market",
    "note": "22h10m in TPE - you collect bags and re-check, so treat it as a full day, not a connection.",
    "items": [
+    {
+     "id": "d0-centurion",
+     "time": "07:00",
+     "name": "The Centurion Lounge, Hong Kong (T1, airside)",
+     "jp": "セン Cardiurion ラウンジ",
+     "photos": [
+      "Hong Kong International Airport Terminal 1",
+      "airport lounge premium seating"
+     ],
+     "maps": "The Centurion Lounge Hong Kong International Airport Terminal 1",
+     "cats": [
+      "lounge"
+     ],
+     "drive": null,
+     "kid": 4,
+     "tabelog": null,
+     "tier": "Amex Platinum",
+     "duration": "07:00-24:00 daily",
+     "why": "Your Amex Platinum puts the whole family into the Centurion Lounge at HKG T1 near Gate 60, level 7 - showers, a proper bar and hot food, open 07:00 for your 10:10 departure. The guest allowance is family-based: your wife and all three kids come in free with you, not two guests and a queue.",
+     "tip": "Kids: showers are the win - queue for them first while the adults eat, they will not last to 07:00. Wife: the lounge is airside past Gate 60, so clear security first, and every one of you needs a boarding pass showing a seat assignment with the name matching the card.",
+     "hours": "07:00-24:00, daily",
+     "flags": [
+      "Everyone must be on the SAME flight as the cardholder since 8 Jul 2026",
+      "Card member must be present - the allowance covers your wife and 3 kids",
+      "Entry within 3h of departure - be through security by 07:15",
+      "Extra guest HKD 380 (18+) / HKD 230 (2-17)"
+     ]
+    },
+    {
+     "id": "d0-plaza",
+     "time": "12:30",
+     "name": "Plaza Premium Lounge, Taoyuan T1 (24 hours)",
+     "jp": "プラザ プレミアム ラウンジ",
+     "photos": [
+      "airport lounge premium seating",
+      "Taiwan Taoyuan International Airport"
+     ],
+     "maps": "Plaza Premium Lounge Taiwan Taoyuan International Airport Terminal 1",
+     "cats": [
+      "lounge"
+     ],
+     "drive": null,
+     "kid": 3,
+     "tabelog": null,
+     "tier": "Amex Platinum / Priority Pass",
+     "duration": "24 hours",
+     "why": "Your 22-hour Taipei layover has a free lounge attached to it. Plaza Premium in Terminal 1 runs 24 hours and your Amex Platinum or Priority Pass opens it, so the family can shower, eat and lie down properly instead of camping on a floor for a day.",
+     "tip": "Kids: the free 24-hour airside showers in Terminal 1 level 4, between the Plaza Premium and Starlux lounges, are the single best thing in this airport for an 8 and 11 year old at midnight. Wife: the airside Skytrain between Terminal 1 and Terminal 2 takes about 2 minutes with no re-screening, so this lounge is reachable even though you are departing from Terminal 2.",
+     "hours": "24 hours, daily",
+     "flags": [
+      "Zone D was closed for renovation 3 Mar - 30 Apr 2026 - check which zone is open in 2027",
+      "Walk-up if the card does not work: about NT$1,350 for 2 hours",
+      "Free airside showers in T1 level 4, no lounge needed"
+     ]
+    },
     {
      "id": "d0-flight1",
      "time": "10:10",
@@ -610,6 +733,32 @@
    "title": "Arrive New Chitose, drive to Otaru, canal at night",
    "note": "Japan switches to summer time on 28 March 2027, the morning after the Taipei layover. Everything in this app is local time.",
    "items": [
+    {
+     "id": "d1-royal",
+     "time": "15:00",
+     "name": "Royal Lounge, New Chitose (EVA, 4F)",
+     "jp": "ロイヤル ラウンジ",
+     "photos": [
+      "airport lounge interior",
+      "New Chitose Airport interior"
+     ],
+     "maps": "New Chitose Airport International Terminal Royal Lounge",
+     "cats": [
+      "lounge"
+     ],
+     "drive": null,
+     "kid": 3,
+     "tabelog": null,
+     "tier": "EVA business / Star Alliance Gold",
+     "duration": "07:30-21:00",
+     "why": "You land at New Chitose at 15:00 and the Royal Lounge on level 4 of the international terminal is EVA's own lounge - 231 seats, showers, Hokkaido food and charging outlets, open 07:30 to 21:00. It is the one lounge at this airport that has showers worth using.",
+     "tip": "Kids: this is the shower stop before the drive to Otaru - two hours in a car after a flight is a lot to ask of them. Wife: it is airside after immigration, so you go up from the 3F arrival level by the escalator opposite Gate 69.",
+     "hours": "07:30-21:00, all year round",
+     "flags": [
+      "EVA's contract lounge - access needs EVA business class, EVA Royal Laurel or Star Alliance Gold",
+      "Free 24-hour showers here beat any lounge in the building"
+     ]
+    },
     {
      "id": "d1-flight2",
      "time": "10:10",
@@ -1798,6 +1947,35 @@
    "title": "Airport Express, butter sand, and home",
    "note": "Leave the hotel at 11:15 with bags already bought. The 2h45m buffer in front of BR115 is the safety margin - do not spend it.",
    "items": [
+    {
+     "id": "d8-onsen",
+     "time": "13:00",
+     "name": "New Chitose Airport Onsen (domestic terminal 4F)",
+     "jp": "新千歳空港温泉",
+     "photos": [
+      "onsen indoor bath",
+      "onsen open air bath snow"
+     ],
+     "maps": "New Chitose Airport Onsen domestic terminal 4F",
+     "cats": [
+      "lounge",
+      "onsen"
+     ],
+     "drive": null,
+     "kid": 5,
+     "tabelog": null,
+     "tier": "JPY 2,600",
+     "duration": "10:00-09:00 next day",
+     "why": "Before the flight home there is a real hot spring inside the airport - natural sodium chloride bicarbonate water, an outdoor bath and a dry sauna, on level 4 of the domestic terminal, 23 hours a day. It costs JPY 2,600 for an adult and JPY 1,300 for a child aged 7 and over, and it beats sitting in an airport lounge with a 16:15 departure looming.",
+     "tip": "Kids: large baths are split by gender from age 7, so your 7 year old goes with mum or dad, not alone, and nobody under 18 can enter the facility unaccompanied. Wife: towels and yukata are included in the fee, so pack nothing. Go before the domestic-terminal shopping, not after - you need 45 minutes plus the terminal transfer.",
+     "hours": "10:00 - 09:00 the next day, last entry 07:30",
+     "flags": [
+      "Tattoos are refused entry - strictly no stickers that look like tattoos",
+      "Children in diapers are not permitted in the large baths",
+      "JPY 2,600 adults / JPY 1,300 children 7+ / preschool free",
+      "After 01:00 a late-night surcharge of JPY 2,000 applies"
+     ]
+    },
     {
      "id": "d8-express",
      "time": "12:00",

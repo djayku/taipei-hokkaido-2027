@@ -35,7 +35,7 @@
 :root{
   --paper:#f6f3ee; --card:#fffdfa; --ink:#141210; --muted:#6d655c; --line:#e3ddd3;
   --accent:#c1440e; --accent-soft:#f7e6de; --gold:#a9832c;
-  --ski:#2c6ea8; --onsen:#8c4a2f; --food:#a4552a; --shop:#6b4e9e; --logi:#4a6b52;
+  --ski:#2c6ea8; --onsen:#8c4a2f; --food:#a4552a; --shop:#6b4e9e; --logi:#4a6b52; --lounge:#0f6f6b;
   --r:16px; --sh:0 1px 2px rgba(20,18,16,.05),0 8px 24px -12px rgba(20,18,16,.18);
   --serif:'Cormorant Garamond',Georgia,serif; --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
 }
@@ -123,12 +123,14 @@ a{color:var(--accent);text-decoration:none}
 .stop.cat-food:before{border-color:var(--food)}
 .stop.cat-shopping:before{border-color:var(--shop)}
 .stop.cat-logistics:before{border-color:var(--logi)}
+.cat-lounge:before{border-color:var(--lounge)}
 .stoptime{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.04em;font-variant-numeric:tabular-nums}
 .stop.cat-skiing .stoptime{color:var(--ski)}
 .stop.cat-onsen .stoptime{color:var(--onsen)}
 .stop.cat-food .stoptime{color:var(--food)}
 .stop.cat-shopping .stoptime{color:var(--shop)}
 .stop.cat-logistics .stoptime{color:var(--logi)}
+.cat-lounge .stoptime{color:var(--lounge)}
 .stopname{font-size:17px;font-weight:700;margin:2px 0 2px;letter-spacing:-.01em}
 .stopjp{font-size:12px;color:var(--muted);margin-bottom:8px}
 
@@ -233,6 +235,7 @@ button,.pill,.daytab,.act{-webkit-user-select:none;user-select:none;-webkit-touc
   .bd.tab{background:#2a1c14;color:#d99b6a}
   .bd.hrs{background:#211a2b;color:#a98fd0}
   .bd.tier{background:#241f12;color:#d9b45c}
+  .bd.lounge{background:#0e2a29;color:#6fc7c2}
   .bd.warn{background:#2e1a14;color:#ff8a63}
   .fl{background:#2e1a14;color:#ff8a63}
   .tip{background:#151922;border-left-color:var(--gold);color:#b9c0c9}
@@ -517,8 +520,9 @@ const FILTERS = [
   {id:'food', label:'Food & Tabelog', dot:'#a4552a'},
   {id:'shopping', label:'Shopping', dot:'#6b4e9e'},
   {id:'logistics', label:'Logistics', dot:'#4a6b52'},
+  {id:'lounge', label:'Lounge & Cards', dot:'#0f6f6b'},
 ];
-const CATC = {skiing:'#2c6ea8', onsen:'#8c4a2f', food:'#a4552a', shopping:'#6b4e9e', logistics:'#4a6b52'};
+const CATC = {skiing:'#2c6ea8', onsen:'#8c4a2f', food:'#a4552a', shopping:'#6b4e9e', logistics:'#4a6b52', lounge:'#0f6f6b'};
 
 /* ---------------- data ---------------- */
 let DATA = null;
@@ -585,6 +589,7 @@ function card(item, prev){
   if (item.hours) b.push(`<span class="bd hrs">🕐 ${esc(item.hours.split(' - ')[0])}</span>`);
   b.push(`<span class="bd tier">${esc(item.tier)}</span>`);
   if (item.duration) b.push(`<span class="bd">⏱ ${esc(item.duration)}</span>`);
+  if ((item.cats||[]).includes('lounge')) b.push(`<span class="bd lounge">💳 Lounge access</span>`);
   for (const f of (item.flags||[])) b.push(`<span class="bd warn">⚠ ${esc(f)}</span>`);
 
   const ph = p
@@ -624,7 +629,8 @@ function renderMain(){
       <div class="meta"><span class="tag dark">${esc(d.tz)}</span><span class="tag">${items.length} stops</span>
         <span class="tag">${esc(d.items.filter(i=>i.cats.includes('food')).length)} food</span>
         <span class="tag">${esc(d.items.filter(i=>i.cats.includes('skiing')).length)} ski</span>
-        <span class="tag">${esc(d.items.filter(i=>i.cats.includes('onsen')).length)} onsen</span></div>
+        <span class="tag">${esc(d.items.filter(i=>i.cats.includes('onsen')).length)} onsen</span>
+        <span class="tag">${esc(d.items.filter(i=>i.cats.includes('lounge')).length)} lounge</span></div>
       ${d.note ? `<p class="daynote">${esc(d.note)}</p>` : ''}
     </section>`;
     if (!items.length){

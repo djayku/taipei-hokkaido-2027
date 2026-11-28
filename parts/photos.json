@@ -304,5 +304,29 @@
   "page": "https://commons.wikimedia.org/wiki/File:EVA_Air_Boeing_787-10_B-17810_lining_up_at_Taipei_Songshan_April_2026_1.jpg",
   "artist": "4300streetcar",
   "license": "CC BY 4.0"
+ },
+ "Hong Kong International Airport Terminal 1": {
+  "thumb": "img/hong-kong-international-airport-terminal-1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_International_Airport_Terminal_1_Level_7_shops_29-07-2024.jpg",
+  "artist": "LN9267",
+  "license": "CC BY-SA 4.0"
+ },
+ "airport lounge interior": {
+  "thumb": "img/airport-lounge-interior.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:EVA_Air_Lounge,_Suvarnabhumi_Airport_(BKK)_(2025)_-_IMG_03.jpg",
+  "artist": "Chainwit.",
+  "license": "CC BY 4.0"
+ },
+ "onsen indoor bath": {
+  "thumb": "img/onsen-indoor-bath.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tsuru-no-yu_Indoor.jpg",
+  "artist": "Bjckashiwa",
+  "license": "CC BY-SA 4.0"
+ },
+ "airport lounge premium seating": {
+  "thumb": "img/airport-lounge-premium-seating.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:South_Lounge_(club_class)_T5,_Heathrow_Airport_-_geograph.org.uk_-_6415290.jpg",
+  "artist": "Ian S",
+  "license": "CC BY-SA 2.0"
  }
 }
