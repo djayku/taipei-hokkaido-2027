@@ -7,6 +7,11 @@
 <meta name="theme-color" content="#12100e" />
 <meta name="description" content="Family itinerary for Taipei and Hokkaido, 27 March - 4 April 2027. 9 days, 5 people, 3 ski days, 3 onsens." />
 <link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="icons/icon-192.png" />
+<link rel="icon" href="icons/icon-192.png" type="image/png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="HK Trip" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <link rel="preconnect" href="https://fonts.googleapis.com"">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -60,8 +65,9 @@ a{color:var(--accent);text-decoration:none}
 .tips b{color:#f6f3ee}
 
 /* ---------- sticky control bar ---------- */
-.bar{position:sticky;top:0;z-index:40;background:rgba(246,243,238,.93);backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line);padding:10px 0 9px;margin-top:-1px}
+.bar{position:sticky;top:0;z-index:40;background:rgba(246,243,238,.94);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);padding:10px 0 9px;margin-top:-1px;
+  box-shadow:0 6px 18px -12px rgba(20,18,16,.35)}
 .bar .row{display:flex;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:1px}
 .bar .row::-webkit-scrollbar{display:none}
 .daytab{flex:0 0 auto;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);
@@ -111,6 +117,8 @@ a{color:var(--accent);text-decoration:none}
 .stopjp{font-size:12px;color:var(--muted);margin-bottom:8px}
 
 /* ---------- card ---------- */
+.card.flashme{animation:flashme 1.6s ease}
+@keyframes flashme{0%,100%{box-shadow:var(--sh)}20%{box-shadow:0 0 0 4px var(--gold),0 8px 24px -12px rgba(20,18,16,.18)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);margin:8px 0 12px}
 .photo{position:relative;aspect-ratio:16/9;background:#e8e2d8;overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
@@ -148,6 +156,70 @@ a{color:var(--accent);text-decoration:none}
   background:var(--card);color:var(--ink);display:inline-flex;align-items:center;gap:5px}
 .act.maps{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .act:active{transform:translateY(1px)}
+
+/* ---------- now / next surface ---------- */
+.nowcard{background:linear-gradient(160deg,#1d1a16,#2a211a);color:var(--paper);
+  padding:13px 15px 14px;margin:0 -16px 10px;border-radius:14px;
+  box-shadow:0 10px 30px -14px rgba(0,0,0,.5)}
+.nowcard .nc-top{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.nowcard .nc-lbl{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#c9a227;font-weight:700}
+.nowcard .nc-when{font-size:11px;color:#b7ada3;margin-left:auto;font-variant-numeric:tabular-nums;text-align:right}
+.nowcard .nc-name{font-family:var(--serif);font-size:23px;line-height:1.1;margin:0 0 3px}
+.nowcard .nc-meta{font-size:12px;color:#c3bab0;margin:0}
+.nowcard .nc-meta b{color:#f6f3ee}
+.nowcard.idle .nc-name{font-size:19px;color:#c3bab0}
+.nowcard .nc-bar{height:3px;background:rgba(255,255,255,.14);border-radius:3px;margin-top:10px;overflow:hidden}
+.nowcard .nc-bar i{display:block;height:100%;background:#c9a227;border-radius:3px}
+.nc-jump{display:inline-block;margin-top:9px;font-size:12px;font-weight:700;color:#c9a227;
+  text-decoration:none;border-bottom:1px solid rgba(201,162,39,.4)}
+
+/* ---------- offline badge ---------- */
+.offline{position:fixed;left:12px;top:12px;z-index:70;background:#c1440e;color:#fff;font-size:11px;
+  font-weight:700;padding:6px 11px;border-radius:999px;display:none;align-items:center;gap:6px;
+  box-shadow:0 6px 18px -6px rgba(0,0,0,.4)}
+.offline.show{display:flex}
+
+/* ---------- install hint ---------- */
+.install{position:fixed;left:12px;right:12px;bottom:76px;z-index:65;background:#141210;color:var(--paper);
+  border-radius:14px;padding:13px 15px;display:none;box-shadow:0 12px 34px -10px rgba(0,0,0,.5)}
+.install.show{display:block}
+.install .ih{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#c9a227;font-weight:700}
+.install p{margin:5px 0 10px;font-size:13px;line-height:1.45}
+.install .ib{background:#c9a227;color:#141210;border:0;padding:9px 14px;border-radius:9px;font-size:13px;font-weight:700;margin-right:8px}
+.install .ix{background:rgba(255,255,255,.14);color:var(--paper);padding:9px 14px;border-radius:9px;font-size:13px;font-weight:600}
+
+/* ---------- climate strip ---------- */
+.climate{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:12px 0 4px;padding-bottom:2px}
+.climate::-webkit-scrollbar{display:none}
+.cbox{flex:0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;
+  text-align:center;min-width:92px}
+.cbox .cd{font-size:10px;color:var(--muted);letter-spacing:.08em;font-weight:700}
+.cbox .ct{font-family:var(--serif);font-size:21px;line-height:1.15;margin:2px 0}
+.cbox .cs{font-size:10.5px;color:var(--ski);font-weight:700}
+.cbox .cl{font-size:10px;color:var(--muted);margin-top:2px}
+.card.flashme{animation:flashme 1.6s ease}
+@keyframes flashme{0%,100%{box-shadow:var(--sh)}20%{box-shadow:0 0 0 4px var(--gold),0 8px 24px -12px rgba(20,18,16,.18)}}
+
+/* ---------- print ---------- */
+@media print{
+  .bar,.dock,.install,.offline,.climate-mount,.mast .windows,.mast .tips{display:none!important}
+  body{background:#fff;font-size:11pt}
+  .mast{background:#fff;color:#000;padding:0 0 8pt;border-bottom:2pt solid #000}
+  .mast h1{color:#000;font-size:24pt}
+  .mast .sub,.mast .kicker,.mast .familyline{color:#555}
+  .stat{border:1px solid #ccc;background:#fff}
+  .stat b{color:#000}.stat span{color:#666}
+  .wrap{max-width:100%;padding:0}
+  .card{break-inside:avoid;box-shadow:none;border:1px solid #ddd}
+  .photo{aspect-ratio:16/7}
+  .dayhead{break-after:avoid}
+  .dayhead h2{font-size:15pt}
+  .stop{break-inside:avoid}
+  .stopname{font-size:11pt}
+  .tip,.bd,.fl,.flags{break-inside:avoid}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:7pt;color:#666;word-break:break-all}
+  .acts .act.maps{background:#fff;color:#000;border-color:#000}
+}
 
 /* ---------- drawers ---------- */
 .dock{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:9px}
@@ -230,6 +302,15 @@ a{color:var(--accent);text-decoration:none}
 </head>
 <body>
 
+<div class="offline" id="offline-badge">📡 Offline - showing saved trip</div>
+
+<div class="install" id="install-card">
+  <div class="ih">Add to your home screen</div>
+  <p>Open this in Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>. The whole trip works with no signal.</p>
+  <button class="ib" id="install-yes">Show me</button>
+  <button class="ix" id="install-no">Not now</button>
+</div>
+
 <header class="mast">
   <div class="wrap">
     <div class="kicker">Family Itinerary · 27 March – 4 April 2027</div>
@@ -244,12 +325,17 @@ a{color:var(--accent);text-decoration:none}
 
 <div class="bar">
   <div class="wrap">
+    <div class="nowcard idle" id="nowcard"></div>
     <div class="row" id="daytabs"></div>
     <div class="pills" id="pills"></div>
   </div>
 </div>
 
+<div class="wrap" id="climate-mount"></div>
+
 <main class="wrap" id="main"></main>
+
+
 
 <div class="dock">
   <button class="dockbtn" id="open-budget">💴 Budget</button>
@@ -391,7 +477,7 @@ function card(item, prev){
   const credit = p && p.credit
     ? `<span class="credit">📷 <a href="${esc(p.credit.page)}" target="_blank" rel="noopener">${esc(p.credit.artist || p.credit.license || 'Wikimedia Commons')}</a></span>` : '';
 
-  return `<article class="card">
+  return `<article class="card" id="card-${esc(item.id)}">
     <div class="photo">${ph}${credit}</div>
     <div class="badges">${b.join('')}</div>
     <div class="body">
@@ -509,14 +595,144 @@ document.querySelectorAll('[data-cur]').forEach(b=>b.onclick=()=>{
   renderBudget();
 });
 
+
+/* ---------------- now / next ---------------- */
+function tripDates(){
+  // map day id -> YYYY-MM-DD for the 2027 trip
+  const D = {day0:'2027-03-27',day1:'2027-03-28',day2:'2027-03-29',day3:'2027-03-30',
+             day4:'2027-03-31',day5:'2027-04-01',day6:'2027-04-02',day7:'2027-04-03',day8:'2027-04-04'};
+  return D;
+}
+// local time in the destination timezone (JST = UTC+9, HKT/Taipei = UTC+8)
+function destNow(tz){
+  const off = tz === 'JST' ? 9 : 8;
+  const d = new Date(Date.now() + (new Date().getTimezoneOffset() + off*60) * 60000);
+  return {date: d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),
+          mins: d.getHours()*60 + d.getMinutes(), label: d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})};
+}
+function toMins(t){ const [h,m]=t.split(':').map(Number); return h*60+(m||0); }
+
+function renderNow(){
+  const D = tripDates();
+  const el = document.getElementById('nowcard');
+  if (!el) return;
+  // find the day whose date matches today in that day's timezone
+  let hit = null;
+  for (const d of DATA.days){
+    const n = destNow(d.tz);
+    if (n.date === D[d.id]){ hit = {day:d, now:n}; break; }
+  }
+  if (!hit){
+    // not travelling: show the countdown
+    const first = DATA.days[0];
+    const n = destNow('JST');
+    const target = new Date(D.day0 + 'T00:00:00+09:00');
+    const days = Math.ceil((target - new Date()) / 86400000);
+    el.className = 'nowcard idle';
+    el.innerHTML = `<div class="nc-top"><span class="nc-lbl">Trip starts in</span>
+      <span class="nc-when">${days>0 ? days + ' days' : 'now'}</span></div>
+      <p class="nc-name">Taipei &amp; Hokkaido</p>
+      <p class="nc-meta">27 March - 4 April 2027 · ${DATA.days.length} days · family of 5</p>
+      <a class="nc-jump" href="#main">Jump to the itinerary</a>`;
+    return;
+  }
+  // within the trip: what is happening right now, and what is next
+  const items = hit.day.items;
+  const now = hit.now.mins;
+  let cur = null, next = null;
+  for (let i=0;i<items.length;i++){
+    const m = toMins(items[i].time);
+    if (m <= now) cur = items[i];
+    else if (!next) next = items[i];
+  }
+  const day = hit.day;
+  const label = cur ? 'Happening now' : (next ? 'Up next' : 'Day complete');
+  const item = cur || next;
+  if (!item){ el.className='nowcard idle'; el.innerHTML=''; return; }
+  const start = toMins(item.time);
+  const prog = cur ? Math.max(0, Math.min(100, Math.round((now-start)/(start+90-start)*100))) : 0;
+  el.className = 'nowcard';
+  el.innerHTML = `<div class="nc-top"><span class="nc-lbl">${label}</span>
+      <span class="nc-when">${day.n} · ${day.date} · ${hit.now.label} ${day.tz}</span></div>
+    <p class="nc-name">${esc(item.name)}</p>
+    <p class="nc-meta">${cur ? '<b>Started</b> ' + esc(item.time) : '<b>At</b> ' + esc(item.time)} · ${esc(item.drive||'')} ${esc(item.duration||'')}</p>
+    <div class="nc-bar"><i style="width:${prog}%"></i></div>
+    <a class="nc-jump" href="#" data-jump="${item.id}">Open this stop</a>`;
+  el.querySelector('[data-jump]').onclick = (e) => {
+    e.preventDefault();
+    state.day = 'all';
+    renderTabs(); renderMain();
+    const t = setTimeout(() => {
+      const target = document.getElementById('card-' + item.id);
+      if (target) { target.scrollIntoView({behavior:'smooth', block:'center'}); target.classList.add('flashme'); setTimeout(()=>target.classList.remove('flashme'),1600); }
+    }, 60);
+  };
+}
+
+/* ---------------- climate ---------------- */
+function renderClimate(){
+  const mount = document.getElementById('climate-mount');
+  if (!mount || !CLIMATE) return;
+  const D = tripDates();
+  const rows = [];
+  for (const d of DATA.days){
+    for (const [k, v] of Object.entries(CLIMATE)){
+      if (k.startsWith('_')) continue;
+      const day = v.days.find(x => x.date === D[d.id]);
+      if (day) rows.push({day:d, place:v.name, tmax:day.tmax, tmin:day.tmin, snow:day.snow});
+    }
+  }
+  if (!rows.length) return;
+  mount.innerHTML = `<div class="cathead" style="border-top:2px solid var(--line)">Typical weather · late March in Hokkaido</div>
+    <div class="climate">` + rows.map(r => `<div class="cbox">
+      <div class="cd">${esc(r.day.date.slice(5))} · ${esc(r.place)}</div>
+      <div class="ct">${r.tmax}°</div>
+      <div class="cl">low ${r.tmin}°</div>
+      <div class="cs">${r.snow>0.3 ? r.snow+'cm snow' : 'no snow'}</div>
+    </div>`).join('') + `</div>
+    <p class="bnote">Averages of the same calendar dates in recent years, not a forecast - the trip is still months away. Furano at night runs below freezing, so the onsen stops are not optional.</p>`;
+}
+
+/* ---------------- offline + install + service worker ---------------- */
+let CLIMATE = null;
+function netStatus(){
+  const on = navigator.onLine;
+  const b = document.getElementById('offline-badge');
+  b.classList.toggle('show', !on);
+  b.textContent = on ? '' : '📡 Offline - showing the saved trip';
+  b.classList.toggle('gap', !on);
+}
+function registerSW(){
+  if (!('serviceWorker' in navigator)) return;
+  navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+function installPrompt(){
+  const card = document.getElementById('install-card');
+  if (!card) return;
+  const dismissed = localStorage.getItem('th2027_install');
+  const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  if (!dismissed && !standalone && !state.dismissedInstall) card.classList.add('show');
+  document.getElementById('install-yes').onclick = () => {
+    card.classList.remove('show');
+    const m = document.getElementById('install-hint');
+    if (m) m.scrollIntoView({behavior:'smooth', block:'center'});
+  };
+  document.getElementById('install-no').onclick = () => {
+    card.classList.remove('show');
+    localStorage.setItem('th2027_install','1');
+  };
+}
+
 /* ---------------- boot ---------------- */
 async function boot(){
   // venues.json already carries trip + budget + checklist + days.
   // photos.json is optional - the app degrades to typographic placeholders.
-  const [d, ph] = await Promise.all([
+  const [d, ph, cl] = await Promise.all([
     fetch('venues.json').then(r=>r.json()),
     fetch('parts/photos.json').then(r=>r.json()).catch(()=>({})),
+    fetch('parts/climate.json').then(r=>r.json()).catch(()=>null),
   ]);
+  CLIMATE = cl;
   DATA = d;
   // photos.json maps query -> one verified candidate (or a list of them)
   for (const [q, v] of Object.entries(ph)){
@@ -525,6 +741,10 @@ async function boot(){
     if (c && c.thumb) PHOTO[q] = c;
   }
   renderMast(); renderTabs(); renderPills(); renderMain(); renderBudget(); renderCheck();
+  renderNow(); renderClimate(); netStatus(); registerSW(); installPrompt();
+  setInterval(renderNow, 60000);
+  window.addEventListener('online', netStatus);
+  window.addEventListener('offline', netStatus);
 }
 boot().catch(err=>{
   document.getElementById('main').innerHTML =
