@@ -14,7 +14,7 @@
  * Version bumping is required: iOS Safari caches the old worker indefinitely
  * and the "add to home screen" icon will keep serving the old build.
  */
-const VERSION = 'th2027-v8';
+const VERSION = 'th2027-v9';
 const SHELL = `shell-${VERSION}`;
 const DATA = `data-${VERSION}`;
 const MEDIA = `media-${VERSION}`;
