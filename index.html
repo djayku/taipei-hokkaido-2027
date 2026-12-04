@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Taipei &amp; Hokkaido · 27 Mar – 4 Apr 2027</title>
+<title>Straight-to-Furano · Taipei &amp; Hokkaido · 27 Mar – 4 Apr 2027</title>
 <meta name="theme-color" content="#12100e" />
 <meta name="description" content="Family itinerary for Taipei and Hokkaido, 27 March - 4 April 2027. 9 days, 5 people, 3 ski days, 3 onsens." />
 <link rel="manifest" href="manifest.webmanifest" />
@@ -12,13 +12,13 @@
 <link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png" />
 
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Taipei &amp; Hokkaido" />
+<meta property="og:title" content="Straight-to-Furano · Taipei &amp; Hokkaido" />
 <meta property="og:description" content="Nine days, five people, two islands. Day-by-day itinerary with verified hours, real photos, budget and pre-trip checklist - works with no signal." />
 <meta property="og:image" content="https://djayku.github.io/taipei-hokkaido-2027/media/og-card.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Taipei &amp; Hokkaido" />
+<meta name="twitter:title" content="Straight-to-Furano · Taipei &amp; Hokkaido" />
 <meta name="twitter:image" content="https://djayku.github.io/taipei-hokkaido-2027/media/og-card.png" />
 <link rel="apple-touch-startup-image" href="media/splash.png" />
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f3ee" />
@@ -35,7 +35,7 @@
 :root{
   --paper:#f6f3ee; --card:#fffdfa; --ink:#141210; --muted:#6d655c; --line:#e3ddd3;
   --accent:#c1440e; --accent-soft:#f7e6de; --gold:#a9832c;
-  --ski:#2c6ea8; --onsen:#8c4a2f; --food:#a4552a; --shop:#6b4e9e; --logi:#4a6b52; --lounge:#0f6f6b;
+  --ski:#2c6ea8; --onsen:#8c4a2f; --wife:#b0476b; --food:#a4552a; --shop:#6b4e9e; --logi:#4a6b52;
   --r:16px; --sh:0 1px 2px rgba(20,18,16,.05),0 8px 24px -12px rgba(20,18,16,.18);
   --serif:'Cormorant Garamond',Georgia,serif; --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
 }
@@ -123,14 +123,14 @@ a{color:var(--accent);text-decoration:none}
 .stop.cat-food:before{border-color:var(--food)}
 .stop.cat-shopping:before{border-color:var(--shop)}
 .stop.cat-logistics:before{border-color:var(--logi)}
-.cat-lounge:before{border-color:var(--lounge)}
+.cat-wife:before{border-color:var(--wife)}
 .stoptime{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.04em;font-variant-numeric:tabular-nums}
 .stop.cat-skiing .stoptime{color:var(--ski)}
 .stop.cat-onsen .stoptime{color:var(--onsen)}
 .stop.cat-food .stoptime{color:var(--food)}
 .stop.cat-shopping .stoptime{color:var(--shop)}
 .stop.cat-logistics .stoptime{color:var(--logi)}
-.cat-lounge .stoptime{color:var(--lounge)}
+.cat-wife .stoptime{color:var(--wife)}
 .stopname{font-size:17px;font-weight:700;margin:2px 0 2px;letter-spacing:-.01em}
 .stopjp{font-size:12px;color:var(--muted);margin-bottom:8px}
 
@@ -235,7 +235,7 @@ button,.pill,.daytab,.act{-webkit-user-select:none;user-select:none;-webkit-touc
   .bd.tab{background:#2a1c14;color:#d99b6a}
   .bd.hrs{background:#211a2b;color:#a98fd0}
   .bd.tier{background:#241f12;color:#d9b45c}
-  .bd.lounge{background:#0e2a29;color:#6fc7c2}
+  .bd.wife{background:#3a1526;color:#f0a3c0}
   .bd.warn{background:#2e1a14;color:#ff8a63}
   .fl{background:#2e1a14;color:#ff8a63}
   .tip{background:#151922;border-left-color:var(--gold);color:#b9c0c9}
@@ -431,11 +431,11 @@ button,.pill,.daytab,.act{-webkit-user-select:none;user-select:none;-webkit-touc
 
 <header class="mast">
   <div class="wrap">
-    <div class="kicker">Family Itinerary · 27 March – 4 April 2027</div>
-    <h1>Taipei &amp; <em>Hokkaido</em></h1>
+    <div class="kicker" id="m-kicker">Family Itinerary · 27 March – 4 April 2027</div>
+    <h1 id="m-title">Taipei &amp; <em>Hokkaido</em></h1>
     <p class="sub" id="m-sub">One Saturday, two islands, five people</p>
     <button class="hero-play" id="hero-play">▶&nbsp; 34-second trip trailer</button>
-    <div class="familyline"><b>2 adults + 3 kids</b> · aged 11, 8 and 7 · all times local</div>
+    <div class="familyline" id="m-family"></div>
     <div class="stats" id="m-stats"></div>
     <div class="windows" id="m-windows"></div>
     <div class="tips"><ul id="m-tips"></ul></div>
@@ -515,14 +515,14 @@ const state = {
 };
 const FILTERS = [
   {id:'all', label:'All'},
-  {id:'skiing', label:'Skiing', dot:'#2c6ea8'},
+  {id:'skiing', label:'Skiing & Pandaruman', dot:'#2c6ea8'},
   {id:'onsen', label:'Onsen', dot:'#8c4a2f'},
+  {id:'wife', label:'Wife Non-Ski', dot:'#b0476b'},
   {id:'food', label:'Food & Tabelog', dot:'#a4552a'},
   {id:'shopping', label:'Shopping', dot:'#6b4e9e'},
   {id:'logistics', label:'Logistics', dot:'#4a6b52'},
-  {id:'lounge', label:'Lounge & Cards', dot:'#0f6f6b'},
 ];
-const CATC = {skiing:'#2c6ea8', onsen:'#8c4a2f', food:'#a4552a', shopping:'#6b4e9e', logistics:'#4a6b52', lounge:'#0f6f6b'};
+const CATC = {skiing:'#2c6ea8', onsen:'#8c4a2f', wife:'#b0476b', food:'#a4552a', shopping:'#6b4e9e', logistics:'#4a6b52'};
 
 /* ---------------- data ---------------- */
 let DATA = null;
@@ -538,6 +538,12 @@ const dirLink = (o,d) => 'https://www.google.com/maps/dir/?api=1&origin=' + enco
 /* ---------------- render ---------------- */
 function renderMast(){
   const t = DATA.trip;
+  const fam = document.getElementById('m-family');
+  if (fam) fam.innerHTML = `<b>${esc(t.family.split(' (')[0])}</b> · aged ${esc((t.family.match(/\((.+?)\)/)||['',''])[1])} · all times local`;
+  const kick = document.getElementById('m-kicker');
+  if (kick) kick.textContent = 'Family Itinerary · ' + t.dates;
+  const ttl = document.getElementById('m-title');
+  if (ttl) ttl.textContent = t.title;
   document.getElementById('m-sub').textContent = t.subtitle + ' · ' + t.dates;
   document.getElementById('m-stats').innerHTML = t.hero.map(s =>
     `<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join('');
@@ -583,13 +589,12 @@ function kidStars(n){
 function card(item, prev){
   const p = photoFor(item);
   const b = [];
-  if (item.drive) b.push(`<span class="bd drive">🚗 ${esc(item.drive)}</span>`);
-  if (item.kid) b.push(`<span class="bd kid">👦 ${kidStars(item.kid)}</span>`);
+  if (item.drive) b.push(`<span class="bd drive" title="Drive / transfer time">🚗 ${esc(item.drive)}</span>`);
+  if (item.kid) b.push(`<span class="bd kid" title="Kid-friendly score out of 5">👦 Kid ${kidStars(item.kid)}</span>`);
   if (item.tabelog) b.push(`<span class="bd tab">Tabelog <span class="stars">${'★'.repeat(Math.round(item.tabelog))}</span> ${item.tabelog.toFixed(2)}</span>`);
-  if (item.hours) b.push(`<span class="bd hrs">🕐 ${esc(item.hours.split(' - ')[0])}</span>`);
-  b.push(`<span class="bd tier">${esc(item.tier)}</span>`);
+  if (item.hours) b.push(`<span class="bd hrs" title="Verified operating hours">🕐 ${esc(item.hours.split(' - ')[0])}</span>`);
+  b.push(`<span class="bd tier" title="Budget tier">${esc(item.tier)}</span>`);
   if (item.duration) b.push(`<span class="bd">⏱ ${esc(item.duration)}</span>`);
-  if ((item.cats||[]).includes('lounge')) b.push(`<span class="bd lounge">💳 Lounge access</span>`);
   for (const f of (item.flags||[])) b.push(`<span class="bd warn">⚠ ${esc(f)}</span>`);
 
   const ph = p
@@ -603,8 +608,8 @@ function card(item, prev){
     <div class="photo">${ph}${credit}</div>
     <div class="badges">${b.join('')}</div>
     <div class="body">
-      <p class="why"><b>Why it's a must-do.</b> ${esc(item.why)}</p>
-      <p class="tip"><b>Kid &amp; wife tip.</b> ${esc(item.tip)}</p>
+      <p class="why"><b>Why It's a Must-Do.</b> ${esc(item.why)}</p>
+      <p class="tip"><b>Wife &amp; Kids Tip.</b> ${esc(item.tip)}</p>
       <p class="hours"><b>Hours</b><span>${esc(item.hours || '—')}</span></p>
       <div class="flags">${(item.flags||[]).map(f=>`<span class="fl">${esc(f)}</span>`).join('')}</div>
       <div class="acts">
@@ -627,10 +632,10 @@ function renderMain(){
       <div class="n">${esc(d.n)} · ${esc(d.date)} · ${esc(d.dow)} · ${esc(d.place)}</div>
       <h2>${esc(d.title)}</h2>
       <div class="meta"><span class="tag dark">${esc(d.tz)}</span><span class="tag">${items.length} stops</span>
-        <span class="tag">${esc(d.items.filter(i=>i.cats.includes('food')).length)} food</span>
-        <span class="tag">${esc(d.items.filter(i=>i.cats.includes('skiing')).length)} ski</span>
-        <span class="tag">${esc(d.items.filter(i=>i.cats.includes('onsen')).length)} onsen</span>
-        <span class="tag">${esc(d.items.filter(i=>i.cats.includes('lounge')).length)} lounge</span></div>
+        <span class="tag">${esc(d.items.filter(i=>(i.cats||[]).includes('food')).length)} food</span>
+        <span class="tag">${esc(d.items.filter(i=>(i.cats||[]).includes('skiing')).length)} ski</span>
+        <span class="tag">${esc(d.items.filter(i=>(i.cats||[]).includes('onsen')).length)} onsen</span>
+        <span class="tag">${esc(d.items.filter(i=>(i.cats||[]).includes('wife')).length)} wife non-ski</span></div>
       ${d.note ? `<p class="daynote">${esc(d.note)}</p>` : ''}
     </section>`;
     if (!items.length){
@@ -773,8 +778,8 @@ function renderNow(){
     el.className = 'nowcard idle';
     el.innerHTML = `<div class="nc-top"><span class="nc-lbl">Trip starts in</span>
       <span class="nc-when">${days>0 ? days + ' days' : 'now'}</span></div>
-      <p class="nc-name">Taipei &amp; Hokkaido</p>
-      <p class="nc-meta">27 March - 4 April 2027 · ${DATA.days.length} days · family of 5</p>
+      <p class="nc-name">${esc(DATA.trip.title)}</p>
+      <p class="nc-meta">${esc(DATA.trip.dates)} · ${DATA.days.length} days · ${esc(DATA.trip.family.split(' (')[0])}</p>
       <a class="nc-jump" href="#main">Jump to the itinerary</a>`;
     return;
   }
