@@ -46,6 +46,9 @@ body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:
 button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 a{color:var(--accent);text-decoration:none}
 .wrap{max-width:820px;margin:0 auto;padding:0 16px 120px}
+.bar .wrap{padding-bottom:0}
+html{scroll-padding-top:120px}
+.dayhead,.day{scroll-margin-top:120px}
 
 /* ---------- masthead ---------- */
 .mast{position:relative;overflow:hidden;background:#141210;color:#f6f3ee;padding:34px 0 30px}
@@ -81,7 +84,7 @@ a{color:var(--accent);text-decoration:none}
 .tips b{color:#f6f3ee}
 
 /* ---------- sticky control bar ---------- */
-.bar{position:sticky;top:0;z-index:40;background:rgba(246,243,238,.94);backdrop-filter:blur(14px);
+.bar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 94%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
   border-bottom:1px solid var(--line);padding:10px 0 9px;margin-top:-1px;
   box-shadow:0 6px 18px -12px rgba(20,18,16,.35)}
 .bar .row{display:flex;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:1px}
@@ -216,8 +219,8 @@ body{overscroll-behavior-y:none;padding-left:var(--safe-l);padding-right:var(--s
 .mast{padding-top:calc(34px + var(--safe-t))}
 .bar{padding-top:calc(10px + var(--safe-t))}
 .dock{bottom:calc(16px + var(--safe-b))}
-.install{bottom:calc(76px + var(--safe-b))}
-.wrap{padding-bottom:calc(120px + var(--safe-b))}
+
+main.wrap,#climate-mount{padding-bottom:calc(120px + var(--safe-b))}
 /* no blue tap flash, no accidental text selection on a control */
 button,.pill,.daytab,.act{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 /* pressed state that feels like iOS */
@@ -277,7 +280,7 @@ button,.pill,.daytab,.act{-webkit-user-select:none;user-select:none;-webkit-touc
 
 /* ---------- now / next surface ---------- */
 .nowcard{background:linear-gradient(160deg,#1d1a16,#2a211a);color:var(--paper);
-  padding:13px 15px 14px;margin:0 -16px 10px;border-radius:14px;
+  padding:13px 15px 14px;margin:0 0 10px;border-radius:14px;
   box-shadow:0 10px 30px -14px rgba(0,0,0,.5)}
 .nowcard .nc-top{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
 .nowcard .nc-lbl{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#c9a227;font-weight:700}
@@ -301,8 +304,9 @@ button,.pill,.daytab,.act{-webkit-user-select:none;user-select:none;-webkit-touc
 .install{position:fixed;left:12px;right:12px;bottom:76px;z-index:65;background:#141210;color:var(--paper);
   border-radius:14px;padding:13px 15px;display:none;box-shadow:0 12px 34px -10px rgba(0,0,0,.5)}
 .install.show{display:block}
+  .install{bottom:calc(96px + var(--safe-b))}
 .install .ih{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#c9a227;font-weight:700}
-.install p{margin:5px 0 10px;font-size:13px;line-height:1.45}
+.install p{margin:5px 0 10px;font-size:13px;line-height:1.45;color:#e8e4dc}
 .install .ib{background:#c9a227;color:#141210;border:0;padding:9px 14px;border-radius:9px;font-size:13px;font-weight:700;margin-right:8px}
 .install .ix{background:rgba(255,255,255,.14);color:var(--paper);padding:9px 14px;border-radius:9px;font-size:13px;font-weight:600}
 
@@ -442,9 +446,12 @@ button,.pill,.daytab,.act{-webkit-user-select:none;user-select:none;-webkit-touc
   </div>
 </header>
 
+<div class="wrap nowwrap">
+  <div class="nowcard idle" id="nowcard"></div>
+</div>
+
 <div class="bar">
   <div class="wrap">
-    <div class="nowcard idle" id="nowcard"></div>
     <div class="row" id="daytabs"></div>
     <div class="pills" id="pills"></div>
   </div>
